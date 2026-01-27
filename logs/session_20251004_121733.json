@@ -1,0 +1,78 @@
+{
+  "session_id": "20251004_121733",
+  "start_time": "2025-10-04T12:17:33.688341",
+  "operations": [
+    {
+      "timestamp": "2025-10-04T12:17:33.821443",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 1,
+          "shortname": "0_Framework",
+          "idnumber": "0_FW_2025",
+          "description": "Competency framework for 0"
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:17:33.833837",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 2,
+          "shortname": "1_Framework",
+          "idnumber": "1_FW_2025",
+          "description": "Competency framework for 1"
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:17:33.847916",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 3,
+          "shortname": "2_Framework",
+          "idnumber": "2_FW_2025",
+          "description": "Competency framework for 2"
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:17:33.870979",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 4,
+          "shortname": "3_Framework",
+          "idnumber": "3_FW_2025",
+          "description": "Competency framework for 3"
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    }
+  ]
+}

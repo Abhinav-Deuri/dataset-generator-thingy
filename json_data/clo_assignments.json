@@ -1,0 +1,68 @@
+{
+  "clo_assignments": [
+    {
+      "course_id": 1,
+      "competency_id": 1
+    },
+    {
+      "course_id": 1,
+      "competency_id": 2
+    },
+    {
+      "course_id": 1,
+      "competency_id": 3
+    },
+    {
+      "course_id": 1,
+      "competency_id": 4
+    },
+    {
+      "course_id": 2,
+      "competency_id": 5
+    },
+    {
+      "course_id": 2,
+      "competency_id": 6
+    },
+    {
+      "course_id": 2,
+      "competency_id": 7
+    },
+    {
+      "course_id": 2,
+      "competency_id": 8
+    },
+    {
+      "course_id": 3,
+      "competency_id": 9
+    },
+    {
+      "course_id": 3,
+      "competency_id": 10
+    },
+    {
+      "course_id": 3,
+      "competency_id": 11
+    },
+    {
+      "course_id": 3,
+      "competency_id": 12
+    },
+    {
+      "course_id": 4,
+      "competency_id": 13
+    },
+    {
+      "course_id": 4,
+      "competency_id": 14
+    },
+    {
+      "course_id": 4,
+      "competency_id": 15
+    },
+    {
+      "course_id": 4,
+      "competency_id": 16
+    }
+  ]
+}

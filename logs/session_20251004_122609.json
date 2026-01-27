@@ -1,0 +1,78 @@
+{
+  "session_id": "20251004_122609",
+  "start_time": "2025-10-04T12:26:09.473964",
+  "operations": [
+    {
+      "timestamp": "2025-10-04T12:26:09.556825",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 1,
+          "shortname": "0_Framework",
+          "idnumber": "0_FW_2025",
+          "description": "Competency framework for 0"
+        },
+        "result": {
+          "exception": "core\\exception\\invalid_parameter_exception",
+          "errorcode": "invalidparameter",
+          "message": "Invalid parameter value detected"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:26:09.572811",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 2,
+          "shortname": "1_Framework",
+          "idnumber": "1_FW_2025",
+          "description": "Competency framework for 1"
+        },
+        "result": {
+          "exception": "core\\exception\\invalid_parameter_exception",
+          "errorcode": "invalidparameter",
+          "message": "Invalid parameter value detected"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:26:09.590463",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 3,
+          "shortname": "2_Framework",
+          "idnumber": "2_FW_2025",
+          "description": "Competency framework for 2"
+        },
+        "result": {
+          "exception": "core\\exception\\invalid_parameter_exception",
+          "errorcode": "invalidparameter",
+          "message": "Invalid parameter value detected"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:26:09.607759",
+      "operation": "create_clo_framework",
+      "status": "success",
+      "details": {
+        "framework": {
+          "framework_id": 4,
+          "shortname": "3_Framework",
+          "idnumber": "3_FW_2025",
+          "description": "Competency framework for 3"
+        },
+        "result": {
+          "exception": "core\\exception\\invalid_parameter_exception",
+          "errorcode": "invalidparameter",
+          "message": "Invalid parameter value detected"
+        }
+      }
+    }
+  ]
+}

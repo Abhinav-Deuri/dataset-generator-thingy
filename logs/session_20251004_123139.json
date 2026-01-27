@@ -1,0 +1,19 @@
+{
+  "session_id": "20251004_123139",
+  "start_time": "2025-10-04T12:31:39.904319",
+  "operations": [
+    {
+      "timestamp": "2025-10-04T12:31:39.975333",
+      "operation": "enrol_users",
+      "status": "success",
+      "details": {
+        "count": 30,
+        "result": {
+          "exception": "dml_missing_record_exception",
+          "errorcode": "invaliduser",
+          "message": "Invalid user"
+        }
+      }
+    }
+  ]
+}

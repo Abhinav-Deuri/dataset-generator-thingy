@@ -1,0 +1,116 @@
+{
+  "clos": [
+    {
+      "framework_id": 1,
+      "competency_id": 1,
+      "shortname": "CLO1",
+      "idnumber": "0_CLO1",
+      "description": "CLO1 for 0"
+    },
+    {
+      "framework_id": 1,
+      "competency_id": 2,
+      "shortname": "CLO2",
+      "idnumber": "0_CLO2",
+      "description": "CLO2 for 0"
+    },
+    {
+      "framework_id": 1,
+      "competency_id": 3,
+      "shortname": "CLO3",
+      "idnumber": "0_CLO3",
+      "description": "CLO3 for 0"
+    },
+    {
+      "framework_id": 1,
+      "competency_id": 4,
+      "shortname": "CLO4",
+      "idnumber": "0_CLO4",
+      "description": "CLO4 for 0"
+    },
+    {
+      "framework_id": 2,
+      "competency_id": 5,
+      "shortname": "CLO1",
+      "idnumber": "1_CLO1",
+      "description": "CLO1 for 1"
+    },
+    {
+      "framework_id": 2,
+      "competency_id": 6,
+      "shortname": "CLO2",
+      "idnumber": "1_CLO2",
+      "description": "CLO2 for 1"
+    },
+    {
+      "framework_id": 2,
+      "competency_id": 7,
+      "shortname": "CLO3",
+      "idnumber": "1_CLO3",
+      "description": "CLO3 for 1"
+    },
+    {
+      "framework_id": 2,
+      "competency_id": 8,
+      "shortname": "CLO4",
+      "idnumber": "1_CLO4",
+      "description": "CLO4 for 1"
+    },
+    {
+      "framework_id": 3,
+      "competency_id": 9,
+      "shortname": "CLO1",
+      "idnumber": "2_CLO1",
+      "description": "CLO1 for 2"
+    },
+    {
+      "framework_id": 3,
+      "competency_id": 10,
+      "shortname": "CLO2",
+      "idnumber": "2_CLO2",
+      "description": "CLO2 for 2"
+    },
+    {
+      "framework_id": 3,
+      "competency_id": 11,
+      "shortname": "CLO3",
+      "idnumber": "2_CLO3",
+      "description": "CLO3 for 2"
+    },
+    {
+      "framework_id": 3,
+      "competency_id": 12,
+      "shortname": "CLO4",
+      "idnumber": "2_CLO4",
+      "description": "CLO4 for 2"
+    },
+    {
+      "framework_id": 4,
+      "competency_id": 13,
+      "shortname": "CLO1",
+      "idnumber": "3_CLO1",
+      "description": "CLO1 for 3"
+    },
+    {
+      "framework_id": 4,
+      "competency_id": 14,
+      "shortname": "CLO2",
+      "idnumber": "3_CLO2",
+      "description": "CLO2 for 3"
+    },
+    {
+      "framework_id": 4,
+      "competency_id": 15,
+      "shortname": "CLO3",
+      "idnumber": "3_CLO3",
+      "description": "CLO3 for 3"
+    },
+    {
+      "framework_id": 4,
+      "competency_id": 16,
+      "shortname": "CLO4",
+      "idnumber": "3_CLO4",
+      "description": "CLO4 for 3"
+    }
+  ]
+}

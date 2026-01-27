@@ -1,0 +1,69 @@
+{
+  "assignments": [
+    {
+      "assignment_id": 1,
+      "course_id": 1,
+      "name": "Programming Assignment 1",
+      "intro": "Implement the required tasks",
+      "introformat": 1,
+      "competency": [],
+      "assignsubmission_file_enabled": 1
+    },
+    {
+      "assignment_id": 2,
+      "course_id": 1,
+      "name": "Midterm Project",
+      "intro": "Complete the midterm project",
+      "introformat": 1,
+      "assignsubmission_file_enabled": 1
+    },
+    {
+      "assignment_id": 3,
+      "course_id": 2,
+      "name": "Programming Assignment 1",
+      "intro": "Implement the required tasks",
+      "introformat": 1,
+      "assignsubmission_file_enabled": 1
+    },
+    {
+      "assignment_id": 4,
+      "course_id": 2,
+      "name": "Midterm Project",
+      "intro": "Complete the midterm project",
+      "introformat": 1,
+      "assignsubmission_file_enabled": 1
+    },
+    {
+      "assignment_id": 5,
+      "course_id": 3,
+      "name": "Programming Assignment 1",
+      "intro": "Implement the required tasks",
+      "introformat": 1,
+      "assignsubmission_file_enabled": 1
+    },
+    {
+      "assignment_id": 6,
+      "course_id": 3,
+      "name": "Midterm Project",
+      "intro": "Complete the midterm project",
+      "introformat": 1,
+      "assignsubmission_file_enabled": 1
+    },
+    {
+      "assignment_id": 7,
+      "course_id": 4,
+      "name": "Programming Assignment 1",
+      "intro": "Implement the required tasks",
+      "introformat": 1,
+      "assignsubmission_file_enabled": 1
+    },
+    {
+      "assignment_id": 8,
+      "course_id": 4,
+      "name": "Midterm Project",
+      "intro": "Complete the midterm project",
+      "introformat": 1,
+      "assignsubmission_file_enabled": 1
+    }
+  ]
+}

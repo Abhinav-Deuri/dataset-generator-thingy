@@ -1,0 +1,32 @@
+{
+  "session_id": "20251004_120201",
+  "start_time": "2025-10-04T12:02:01.688730",
+  "operations": [
+    {
+      "timestamp": "2025-10-04T12:02:02.760343",
+      "operation": "create_courses",
+      "status": "success",
+      "details": {
+        "count": 4,
+        "result": [
+          {
+            "id": 7,
+            "shortname": "0"
+          },
+          {
+            "id": 8,
+            "shortname": "1"
+          },
+          {
+            "id": 9,
+            "shortname": "2"
+          },
+          {
+            "id": 10,
+            "shortname": "3"
+          }
+        ]
+      }
+    }
+  ]
+}

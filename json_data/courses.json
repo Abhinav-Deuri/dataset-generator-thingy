@@ -1,0 +1,32 @@
+{
+  "courses": [
+    {
+      "courseid": 1,
+      "fullname": "Introduction to Human-Computer Interaction",
+      "shortname": "0",
+      "categoryid": 1,
+      "summary": "Introduction to Human-Computer Interaction — core topics in Human-Computer Interaction."
+    },
+    {
+      "courseid": 2,
+      "fullname": "Introduction to Human-Computer Interaction",
+      "shortname": "1",
+      "categoryid": 1,
+      "summary": "Introduction to Human-Computer Interaction — core topics in Human-Computer Interaction."
+    },
+    {
+      "courseid": 3,
+      "fullname": "Introduction to Machine Learning",
+      "shortname": "2",
+      "categoryid": 1,
+      "summary": "Introduction to Machine Learning — core topics in Machine Learning."
+    },
+    {
+      "courseid": 4,
+      "fullname": "Introduction to Algorithms",
+      "shortname": "3",
+      "categoryid": 1,
+      "summary": "Introduction to Algorithms — core topics in Algorithms."
+    }
+  ]
+}

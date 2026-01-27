@@ -1,0 +1,262 @@
+{
+  "session_id": "20251004_121954",
+  "start_time": "2025-10-04T12:19:54.041344",
+  "operations": [
+    {
+      "timestamp": "2025-10-04T12:19:54.078007",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 1,
+          "competency_id": 1
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.091381",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 1,
+          "competency_id": 2
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.122828",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 1,
+          "competency_id": 3
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.152433",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 1,
+          "competency_id": 4
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.167000",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 2,
+          "competency_id": 5
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.199489",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 2,
+          "competency_id": 6
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.212663",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 2,
+          "competency_id": 7
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.225819",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 2,
+          "competency_id": 8
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.240537",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 3,
+          "competency_id": 9
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.277225",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 3,
+          "competency_id": 10
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.309507",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 3,
+          "competency_id": 11
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.322483",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 3,
+          "competency_id": 12
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.336394",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 4,
+          "competency_id": 13
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.371884",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 4,
+          "competency_id": 14
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.403644",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 4,
+          "competency_id": 15
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    },
+    {
+      "timestamp": "2025-10-04T12:19:54.433730",
+      "operation": "assign_clo_to_course",
+      "status": "success",
+      "details": {
+        "assignment": {
+          "course_id": 4,
+          "competency_id": 16
+        },
+        "result": {
+          "exception": "webservice_access_exception",
+          "errorcode": "accessexception",
+          "message": "Access control exception"
+        }
+      }
+    }
+  ]
+}

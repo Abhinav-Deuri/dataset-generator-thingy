@@ -1,0 +1,37 @@
+[
+  {
+    "id": 8,
+    "username": "stud0001",
+    "email": "mahika.singh24282@dubs.siu-dubai1.ac.ae",
+    "firstname": "Mahika",
+    "lastname": "Singh"
+  },
+  {
+    "id": 9,
+    "username": "stud0002",
+    "email": "mariyah.deesawala2428@dubs.siu-dubai1.ac.ae",
+    "firstname": "Mariyah",
+    "lastname": "Deesawala"
+  },
+  {
+    "id": 10,
+    "username": "stud0003",
+    "email": "mohammed.abshar2428@dubs.siu-dubai1.ac.ae",
+    "firstname": "Mohammed",
+    "lastname": "Rahim"
+  },
+  {
+    "id": 11,
+    "username": "stud0004",
+    "email": "samiksh.pandey2428@dubs.siu-dubai1.ac.ae",
+    "firstname": "Samiksh",
+    "lastname": "Pandey"
+  },
+  {
+    "id": 12,
+    "username": "stud0005",
+    "email": "aaron.aji2428@dubs.siu-dubai1.ac.ae",
+    "firstname": "Aaron",
+    "lastname": "George"
+  }
+]
