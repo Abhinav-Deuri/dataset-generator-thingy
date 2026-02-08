@@ -30,11 +30,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Flask API rejects unauthenticated requests with 401 status
   4. Flask API validates file uploads (16MB max) and returns structured JSON error responses
   5. System communicates over HTTPS with valid TLS certificate verification
-**Plans**: TBD
+**Plans**: 2 plans
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
+- [ ] 01-01-PLAN.md — Moodle plugin scaffolding (version, settings, capabilities, event observers)
+- [ ] 01-02-PLAN.md — Flask API security hardening (auth, error handlers, file validation, TLS fix)
 
 ### Phase 2: Engagement Data Pipeline
 **Goal**: System automatically captures student engagement events (logins, completions, resource views) and stores them queryable by student, course, CLO, and time period
@@ -114,7 +114,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Plugin Infrastructure + API Security | 0/TBD | Not started | - |
+| 1. Plugin Infrastructure + API Security | 0/2 | Planning complete | - |
 | 2. Engagement Data Pipeline | 0/TBD | Not started | - |
 | 3. Assessment Generation | 0/TBD | Not started | - |
 | 4. Faculty Dashboard | 0/TBD | Not started | - |
@@ -122,4 +122,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 ---
 *Roadmap created: 2026-02-08*
-*Last updated: 2026-02-08 after initial creation*
+*Last updated: 2026-02-08 after Phase 1 planning*
