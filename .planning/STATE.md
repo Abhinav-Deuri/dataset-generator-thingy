@@ -10,29 +10,29 @@ See: .planning/PROJECT.md (updated 2026-02-08)
 ## Current Position
 
 Phase: 2 of 5 (Engagement Data Pipeline)
-Plan: 1 of 3 in Phase 2
-Status: In progress
-Last activity: 2026-02-09 — Completed 02-01-PLAN.md (engagement ingestion layer)
+Plan: 3 of 3 in Phase 2
+Status: Phase complete
+Last activity: 2026-02-09 — Completed 02-03-PLAN.md (engagement query and time-on-task)
 
-Progress: [███░░░░░░░] 30%
+Progress: [████░░░░░░] 40%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
-- Average duration: ~2 min/plan
-- Total execution time: ~6 min
+- Total plans completed: 4
+- Average duration: ~1.5 min/plan
+- Total execution time: ~7 min
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
 | 1. Plugin Infrastructure + API Security | 2/2 | Complete | - |
-| 2. Engagement Data Pipeline | 1/3 | In progress | 2 min |
+| 2. Engagement Data Pipeline | 2/3 | In progress | 1.5 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (plugin scaffolding), 01-02 (API security), 02-01 (engagement ingestion)
-- Trend: Steady progress
+- Last 5 plans: 01-01 (plugin scaffolding), 01-02 (API security), 02-01 (engagement ingestion), 02-03 (query/time-on-task)
+- Trend: Steady progress, improving velocity
 
 *Updated after each plan completion*
 
@@ -52,6 +52,9 @@ Recent decisions affecting current work:
 - Composite unique constraint for dedup (02-01): (timestamp, user_id, event_type, module_id) prevents duplicate events
 - Bulk insert with fallback (02-01): Try bulk insert first, fall back to individual inserts for duplicate handling
 - Event type enumeration (02-01): Restricted to login, module_completion, module_viewed (extensible)
+- 30-minute idle timeout for time-on-task (02-03): Standard learning analytics practice for distinguishing active engagement from idle sessions
+- CLO-based filtering (02-03): Activity.mapped_clos lookup enables outcome-focused engagement analysis
+- Optional time-on-task calculation (02-03): Via include_time_on_task parameter to avoid computation overhead when not needed
 
 ### Pending Todos
 
@@ -64,9 +67,9 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-09
-Stopped at: Completed 02-01-PLAN.md (engagement ingestion layer)
+Stopped at: Completed 02-03-PLAN.md (engagement query and time-on-task)
 Resume file: None
 
 ---
 *State initialized: 2026-02-08*
-*Last updated: 2026-02-09 after 02-01 completion*
+*Last updated: 2026-02-09 after 02-03 completion*
