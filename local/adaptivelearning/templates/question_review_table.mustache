@@ -1,0 +1,97 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Question review table template for faculty to approve/reject/edit AI-generated mappings.
+
+    Context variables:
+    * mappings - array of mapping objects with:
+        - id: mapping ID
+        - questionid: question ID
+        - questionname: question name
+        - questiontext: question text (truncated for display)
+        - questiontext_full: full question text for editing
+        - clo_current: current CLO ID
+        - clo_candidates: array of CLO options [{id, text, selected}]
+        - confidence_pct: confidence as percentage string (e.g., "85%")
+        - confidence_class: CSS class (badge-success/warning/danger)
+        - confidence_tier: tier name (High/Medium/Low)
+        - bloomslevel: Bloom's taxonomy level
+        - status: status (unverified/approved/rejected)
+        - status_class: CSS class for status badge
+        - is_low_confidence: boolean
+        - answers: array of answer objects [{id, text}] for multichoice questions
+    * sesskey - session key for CSRF protection
+}}
+
+<table class="generaltable table table-striped question-review-table">
+    <thead>
+        <tr>
+            <th>Question</th>
+            <th>Mapped CLO</th>
+            <th>Confidence</th>
+            <th>Bloom's Level</th>
+            <th>Status</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {{#mappings}}
+        <tr class="question-row {{#is_low_confidence}}table-warning{{/is_low_confidence}}" data-mappingid="{{id}}" data-questionid="{{questionid}}">
+            <td class="question-cell">
+                <div class="question-display">
+                    <strong>{{questionname}}</strong><br>
+                    <span class="question-text-preview">{{questiontext}}</span>
+                </div>
+                <div class="question-edit" style="display: none;">
+                    <div class="form-group">
+                        <label>Question Text:</label>
+                        <textarea class="form-control question-text-input" rows="4">{{questiontext_full}}</textarea>
+                    </div>
+                    {{#answers}}
+                    <div class="form-group">
+                        <label>Answer {{id}}:</label>
+                        <input type="text" class="form-control answer-input" data-answerid="{{id}}" value="{{text}}">
+                    </div>
+                    {{/answers}}
+                    <button class="btn btn-sm btn-success save-edit" data-mappingid="{{id}}">Save</button>
+                    <button class="btn btn-sm btn-secondary cancel-edit">Cancel</button>
+                </div>
+            </td>
+            <td class="clo-cell">
+                <select class="form-control clo-select" data-mappingid="{{id}}">
+                    {{#clo_candidates}}
+                    <option value="{{id}}" {{#selected}}selected{{/selected}}>{{text}}</option>
+                    {{/clo_candidates}}
+                </select>
+            </td>
+            <td class="confidence-cell">
+                <span class="badge {{confidence_class}}" title="{{confidence_pct}}">
+                    {{confidence_tier}}
+                </span>
+            </td>
+            <td class="blooms-cell">
+                {{bloomslevel}}
+            </td>
+            <td class="status-cell">
+                <span class="badge {{status_class}}">{{status}}</span>
+            </td>
+            <td class="actions-cell">
+                <button class="btn btn-sm btn-primary edit-btn" data-mappingid="{{id}}" title="Edit question">
+                    <i class="fa fa-edit"></i> Edit
+                </button>
+                <button class="btn btn-sm btn-success approve-btn" data-mappingid="{{id}}" title="Approve mapping">
+                    <i class="fa fa-check"></i> Approve
+                </button>
+                <button class="btn btn-sm btn-danger reject-btn" data-mappingid="{{id}}" title="Reject mapping">
+                    <i class="fa fa-times"></i> Reject
+                </button>
+            </td>
+        </tr>
+        {{/mappings}}
+        {{^mappings}}
+        <tr>
+            <td colspan="6" class="text-center">{{nomappings_text}}</td>
+        </tr>
+        {{/mappings}}
+    </tbody>
+</table>
