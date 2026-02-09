@@ -31,7 +31,7 @@ Progress: [████░░░░░░] 40%
 | 2. Engagement Data Pipeline | 3/3 | Complete | 1.5 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (plugin scaffolding), 01-02 (API security), 02-01 (engagement ingestion), 02-03 (query/time-on-task)
+- Last 5 plans: 01-01 (plugin scaffolding), 01-02 (API security), 02-01 (engagement ingestion), 02-02 (Moodle observers), 02-03 (query/time-on-task)
 - Trend: Steady progress, improving velocity
 
 *Updated after each plan completion*
@@ -52,6 +52,10 @@ Recent decisions affecting current work:
 - Composite unique constraint for dedup (02-01): (timestamp, user_id, event_type, module_id) prevents duplicate events
 - Bulk insert with fallback (02-01): Try bulk insert first, fall back to individual inserts for duplicate handling
 - Event type enumeration (02-01): Restricted to login, module_completion, module_viewed (extensible)
+- Fire-and-forget pattern (02-02): Observers use 5-second timeout, failures logged but don't block Moodle
+- Scheduled task as safety net (02-02): Queries logstore every 15 minutes for missed events
+- Login events with null course context (02-02): Login events sent with null course_id and module_id
+- Completion state in context (02-02): Completion events include completion_state in context JSON
 - 30-minute idle timeout for time-on-task (02-03): Standard learning analytics practice for distinguishing active engagement from idle sessions
 - CLO-based filtering (02-03): Activity.mapped_clos lookup enables outcome-focused engagement analysis
 - Optional time-on-task calculation (02-03): Via include_time_on_task parameter to avoid computation overhead when not needed
