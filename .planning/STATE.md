@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-08)
 ## Current Position
 
 Phase: 3 of 5 (Assessment Generation) - IN PROGRESS
-Plan: 1 of 3 in Phase 3
+Plan: 2 of 3 in Phase 3
 Status: Phase 3 in progress
-Last activity: 2026-02-09 — Completed 03-01-PLAN.md
+Last activity: 2026-02-09 — Completed 03-02-PLAN.md
 
-Progress: [██████░░░░] 60%
+Progress: [███████░░░] 70%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 6
-- Average duration: ~1.5 min/plan
-- Total execution time: ~9 min
+- Total plans completed: 7
+- Average duration: ~1.7 min/plan
+- Total execution time: ~12 min
 
 **By Phase:**
 
@@ -29,11 +29,11 @@ Progress: [██████░░░░] 60%
 |-------|-------|-------|----------|
 | 1. Plugin Infrastructure + API Security | 2/2 | Complete | - |
 | 2. Engagement Data Pipeline | 3/3 | Complete | ~2 min |
-| 3. Assessment Generation | 1/3 | In Progress | 2 min |
+| 3. Assessment Generation | 2/3 | In Progress | 2.5 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-02 (API security), 02-01 (engagement ingestion), 02-02 (Moodle observers), 02-03 (query/time-on-task), 03-01 (classification API)
-- Trend: Consistent velocity, complex features maintaining ~2 min/plan
+- Last 5 plans: 02-01 (engagement ingestion), 02-02 (Moodle observers), 02-03 (query/time-on-task), 03-01 (classification API), 03-02 (Moodle assessment infra)
+- Trend: Excellent velocity, infrastructure plans completing quickly (~3 min)
 
 *Updated after each plan completion*
 
@@ -65,6 +65,10 @@ Recent decisions affecting current work:
 - Store all_candidates JSON (03-01): Show faculty top 2-3 CLO matches ranked by confidence score
 - Dynamic thresholding with top-1 fallback (03-01): Return best match if no label exceeds threshold, prevents zero-result scenarios
 - Denormalize clo_text in QuestionCLOMapping (03-01): Trade storage for query performance, avoid JOINs in review UI
+- Unique constraint on (questionid, courseid) (03-02): Prevents duplicate mappings per question per course in Moodle table
+- Status enum: unverified/approved/rejected (03-02): Three-state workflow for faculty review of AI classifications
+- 120-second timeout for classify_batch (03-02): AI classification is computationally expensive, needs longer timeout
+- get_course_clos method (03-02): Retrieves verified CLOs from Flask before triggering classification
 
 ### Pending Todos
 
@@ -77,9 +81,9 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-09
-Stopped at: Completed 03-01-PLAN.md (Flask classification API)
+Stopped at: Completed 03-02-PLAN.md (Moodle assessment infrastructure)
 Resume file: None
 
 ---
 *State initialized: 2026-02-08*
-*Last updated: 2026-02-09 after completing 03-01-PLAN.md*
+*Last updated: 2026-02-09 after completing 03-02-PLAN.md*
