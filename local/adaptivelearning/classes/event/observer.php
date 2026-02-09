@@ -38,7 +38,15 @@ class observer {
             DEBUG_DEVELOPER
         );
 
-        // TODO: Phase 2 will forward this event to Flask API for engagement tracking.
+        $data = [
+            'event_type' => 'module_completion',
+            'user_id' => $event->relateduserid,
+            'course_id' => $event->courseid,
+            'module_id' => $event->contextinstanceid,
+            'timestamp' => $event->timecreated,
+            'context' => ['completion_state' => $event->other['completionstate'] ?? null],
+        ];
+        \local_adaptivelearning\api\engagement_client::send_event($data);
     }
 
     /**
@@ -55,7 +63,15 @@ class observer {
             DEBUG_DEVELOPER
         );
 
-        // TODO: Phase 2 will forward this event to Flask API for engagement tracking.
+        $data = [
+            'event_type' => 'login',
+            'user_id' => $event->userid,
+            'course_id' => null,
+            'module_id' => null,
+            'timestamp' => $event->timecreated,
+            'context' => null,
+        ];
+        \local_adaptivelearning\api\engagement_client::send_event($data);
     }
 
     /**
@@ -76,6 +92,14 @@ class observer {
             DEBUG_DEVELOPER
         );
 
-        // TODO: Phase 2 will forward this event to Flask API for engagement tracking.
+        $data = [
+            'event_type' => 'module_viewed',
+            'user_id' => $event->userid,
+            'course_id' => $event->courseid,
+            'module_id' => $event->contextinstanceid,
+            'timestamp' => $event->timecreated,
+            'context' => null,
+        ];
+        \local_adaptivelearning\api\engagement_client::send_event($data);
     }
 }
