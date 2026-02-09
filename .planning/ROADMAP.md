@@ -50,7 +50,7 @@ Plans:
 **Plans**: 3 plans
 
 Plans:
-- [ ] 02-01-PLAN.md — Flask engagement ingestion layer (EngagementEvent model, marshmallow schemas, single + batch POST endpoints)
+- [x] 02-01-PLAN.md — Flask engagement ingestion layer (EngagementEvent model, marshmallow schemas, single + batch POST endpoints)
 - [ ] 02-02-PLAN.md — Moodle event observers and scheduled task (fire-and-forget HTTP, 15-min batch sync fallback)
 - [ ] 02-03-PLAN.md — Engagement query endpoint and time-on-task calculation (GET with filters, 30-min idle timeout)
 
@@ -115,11 +115,11 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Plugin Infrastructure + API Security | 2/2 | Complete | 2026-02-09 |
-| 2. Engagement Data Pipeline | 0/TBD | Not started | - |
+| 2. Engagement Data Pipeline | 1/3 | In progress | - |
 | 3. Assessment Generation | 0/TBD | Not started | - |
 | 4. Faculty Dashboard | 0/TBD | Not started | - |
 | 5. Learning Content Generation Skeleton | 0/TBD | Not started | - |
 
 ---
 *Roadmap created: 2026-02-08*
-*Last updated: 2026-02-09 after Phase 1 completion*
+*Last updated: 2026-02-09 after 02-01 completion*
