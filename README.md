@@ -150,3 +150,4 @@ Deduplication: composite unique constraint on `(timestamp, user_id, event_type, 
 ## License
 
 GPL v3 (Moodle plugin). Flask API components follow the same license.
+
