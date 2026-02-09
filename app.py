@@ -528,6 +528,415 @@ class EngagementQueryResource(Resource):
 
         return result, 200
 
+# Resource for Classify CLO
+class QuestionClassifyCLOResource(Resource):
+    method_decorators = [require_api_token]
+
+    def post(self):
+        if not CLASSIFIER_PIPELINE:
+            abort(503, message="Classification model is not available.")
+
+        schema = QuestionClassifyCLOSchema()
+        try:
+            data = schema.load(request.get_json())
+        except ValidationError as err:
+            return {'error': 'Validation error', 'messages': err.messages}, 400
+
+        question_text = data['question_text']
+        clo_texts = data['clo_texts']
+        confidence_threshold = data['confidence_threshold']
+
+        # Classify CLO with multi_label=True inside torch.no_grad()
+        with torch.no_grad():
+            clo_result = CLASSIFIER_PIPELINE(
+                question_text,
+                clo_texts,
+                multi_label=True
+            )
+
+            # Sort by score descending
+            sorted_labels = sorted(
+                zip(clo_result['labels'], clo_result['scores']),
+                key=lambda x: x[1],
+                reverse=True
+            )
+
+            # Filter by threshold, fallback to top 1 if none meet threshold
+            filtered = [(label, score) for label, score in sorted_labels if score >= confidence_threshold]
+            if not filtered:
+                filtered = [sorted_labels[0]]
+
+            # Return top 3 candidates
+            clo_candidates = [
+                {'clo_text': label, 'confidence': float(score)}
+                for label, score in filtered[:3]
+            ]
+
+            # Classify Bloom's level
+            blooms_levels = ['Remember', 'Understand', 'Apply', 'Analyze', 'Evaluate', 'Create']
+            blooms_result = CLASSIFIER_PIPELINE(
+                question_text,
+                blooms_levels,
+                multi_label=False
+            )
+
+            blooms_level = blooms_result['labels'][0]
+            blooms_confidence = float(blooms_result['scores'][0])
+
+        return {
+            'clo_candidates': clo_candidates,
+            'blooms_level': blooms_level,
+            'blooms_confidence': blooms_confidence
+        }, 200
+
+# Resource for Batch Classification
+class QuestionClassifyBatchResource(Resource):
+    method_decorators = [require_api_token]
+
+    def post(self):
+        if not CLASSIFIER_PIPELINE:
+            abort(503, message="Classification model is not available.")
+
+        schema = QuestionClassifyBatchSchema()
+        try:
+            data = schema.load(request.get_json())
+        except ValidationError as err:
+            return {'error': 'Validation error', 'messages': err.messages}, 400
+
+        questions = data['questions']
+        clo_texts = data['clo_texts']
+        clo_ids = data['clo_ids']
+        course_id = data['course_id']
+        confidence_threshold = data['confidence_threshold']
+
+        # Ensure clo_ids and clo_texts have same length
+        if len(clo_ids) != len(clo_texts):
+            return {'error': 'clo_ids and clo_texts must have same length'}, 400
+
+        results = []
+        processed = 0
+        duplicates_updated = 0
+        blooms_levels = ['Remember', 'Understand', 'Apply', 'Analyze', 'Evaluate', 'Create']
+
+        # Process all questions in torch.no_grad() context
+        with torch.no_grad():
+            for question in questions:
+                question_id = question['question_id']
+                question_text = question['question_text']
+                question_name = question['question_name']
+
+                # Classify CLO
+                clo_result = CLASSIFIER_PIPELINE(
+                    question_text,
+                    clo_texts,
+                    multi_label=True
+                )
+
+                # Sort by score descending
+                sorted_labels = sorted(
+                    zip(clo_result['labels'], clo_result['scores']),
+                    key=lambda x: x[1],
+                    reverse=True
+                )
+
+                # Filter by threshold, fallback to top 1
+                filtered = [(label, score) for label, score in sorted_labels if score >= confidence_threshold]
+                if not filtered:
+                    filtered = [sorted_labels[0]]
+
+                # Get top 3 candidates with their IDs
+                top_3 = filtered[:3]
+                all_candidates = []
+                for label, score in top_3:
+                    idx = clo_texts.index(label)
+                    all_candidates.append({
+                        'clo_text': label,
+                        'clo_id': clo_ids[idx],
+                        'confidence': float(score)
+                    })
+
+                # Primary CLO is the highest scoring
+                primary_clo = all_candidates[0]
+
+                # Classify Bloom's level
+                blooms_result = CLASSIFIER_PIPELINE(
+                    question_text,
+                    blooms_levels,
+                    multi_label=False
+                )
+
+                blooms_level = blooms_result['labels'][0]
+                blooms_confidence = float(blooms_result['scores'][0])
+
+                # Create or update QuestionCLOMapping record
+                try:
+                    mapping = QuestionCLOMapping(
+                        question_id=question_id,
+                        course_id=course_id,
+                        clo_id=primary_clo['clo_id'],
+                        clo_text=primary_clo['clo_text'],
+                        confidence_score=primary_clo['confidence'],
+                        blooms_level=blooms_level,
+                        blooms_confidence=blooms_confidence,
+                        status='unverified',
+                        question_text=question_text,
+                        question_name=question_name,
+                        all_candidates=all_candidates
+                    )
+                    db.session.add(mapping)
+                    db.session.commit()
+                    processed += 1
+                except IntegrityError:
+                    # Update existing mapping
+                    db.session.rollback()
+                    existing = QuestionCLOMapping.query.filter_by(
+                        question_id=question_id,
+                        course_id=course_id
+                    ).first()
+                    if existing:
+                        existing.clo_id = primary_clo['clo_id']
+                        existing.clo_text = primary_clo['clo_text']
+                        existing.confidence_score = primary_clo['confidence']
+                        existing.blooms_level = blooms_level
+                        existing.blooms_confidence = blooms_confidence
+                        existing.question_text = question_text
+                        existing.question_name = question_name
+                        existing.all_candidates = all_candidates
+                        existing.status = 'unverified'
+                        db.session.commit()
+                        duplicates_updated += 1
+
+                results.append({
+                    'question_id': question_id,
+                    'question_name': question_name,
+                    'primary_clo': primary_clo,
+                    'blooms_level': blooms_level,
+                    'blooms_confidence': blooms_confidence,
+                    'all_candidates': all_candidates
+                })
+
+        return {
+            'results': results,
+            'processed': processed,
+            'duplicates_updated': duplicates_updated
+        }, 201
+
+# Resource for Moodle XML Export
+class MoodleXMLExportResource(Resource):
+    method_decorators = [require_api_token]
+
+    def post(self):
+        schema = MoodleXMLExportSchema()
+        try:
+            data = schema.load(request.get_json())
+        except ValidationError as err:
+            return {'error': 'Validation error', 'messages': err.messages}, 400
+
+        questions = data['questions']
+
+        # Create quiz root element
+        quiz = etree.Element('quiz')
+
+        for q in questions:
+            # Create question element
+            question = etree.SubElement(quiz, 'question', type=q['qtype'])
+
+            # Add name
+            name = etree.SubElement(question, 'name')
+            name_text = etree.SubElement(name, 'text')
+            name_text.text = q['name']
+
+            # Add questiontext with CDATA
+            questiontext = etree.SubElement(question, 'questiontext', format='html')
+            questiontext_text = etree.SubElement(questiontext, 'text')
+            questiontext_text.text = etree.CDATA(q['questiontext'])
+
+            # Add generalfeedback
+            generalfeedback = etree.SubElement(question, 'generalfeedback', format='html')
+            generalfeedback_text = etree.SubElement(generalfeedback, 'text')
+
+            # Add defaultmark
+            defaultmark = etree.SubElement(question, 'defaultmark')
+            defaultmark.text = '1.0000000'
+
+            # Add penalty
+            penalty = etree.SubElement(question, 'penalty')
+            penalty.text = '0.3333333'
+
+            # Add answers for multichoice questions
+            if q['qtype'] == 'multichoice' and q['answers']:
+                for ans in q['answers']:
+                    answer = etree.SubElement(question, 'answer', fraction=ans['fraction'])
+                    ans_text = etree.SubElement(answer, 'text')
+                    ans_text.text = ans['text']
+
+                    ans_feedback = etree.SubElement(answer, 'feedback', format='html')
+                    ans_feedback_text = etree.SubElement(ans_feedback, 'text')
+                    ans_feedback_text.text = ans.get('feedback', '')
+
+            # Add CLO tag
+            if q['clo_text']:
+                clo_tag = etree.SubElement(question, 'tags')
+                clo_tag_item = etree.SubElement(clo_tag, 'tag')
+                clo_tag_text = etree.SubElement(clo_tag_item, 'text')
+                clo_tag_text.text = f"CLO-{q['clo_id']}: {q['clo_text']}"
+
+            # Add Bloom's tag
+            if q['blooms_level']:
+                blooms_tag = etree.SubElement(question, 'tags')
+                blooms_tag_item = etree.SubElement(blooms_tag, 'tag')
+                blooms_tag_text = etree.SubElement(blooms_tag_item, 'text')
+                blooms_tag_text.text = f"Blooms: {q['blooms_level']}"
+
+        # Generate XML string
+        xml_str = etree.tostring(
+            quiz,
+            pretty_print=True,
+            xml_declaration=True,
+            encoding='UTF-8'
+        )
+
+        return xml_str.decode('utf-8'), 200, {
+            'Content-Type': 'application/xml',
+            'Content-Disposition': 'attachment; filename="questions_export.xml"'
+        }
+
+# Resource for Question Mappings
+class QuestionMappingResource(Resource):
+    method_decorators = [require_api_token]
+
+    def get(self, mapping_id=None):
+        if mapping_id:
+            # Get specific mapping
+            mapping = QuestionCLOMapping.query.get_or_404(mapping_id)
+            return {
+                'id': mapping.id,
+                'question_id': mapping.question_id,
+                'course_id': mapping.course_id,
+                'clo_id': mapping.clo_id,
+                'clo_text': mapping.clo_text,
+                'confidence_score': mapping.confidence_score,
+                'blooms_level': mapping.blooms_level,
+                'blooms_confidence': mapping.blooms_confidence,
+                'status': mapping.status,
+                'question_text': mapping.question_text,
+                'question_name': mapping.question_name,
+                'all_candidates': mapping.all_candidates,
+                'reviewed_by': mapping.reviewed_by,
+                'reviewed_at': mapping.reviewed_at,
+                'created_at': mapping.created_at.isoformat() if mapping.created_at else None
+            }, 200
+        else:
+            # Query with filters
+            course_id = request.args.get('course_id', type=int)
+            status = request.args.get('status', type=str)
+            low_confidence = request.args.get('low_confidence', '').lower() in ('true', '1', 'yes')
+
+            if not course_id:
+                return {'error': 'course_id parameter is required'}, 400
+
+            query = QuestionCLOMapping.query.filter_by(course_id=course_id)
+
+            if status:
+                query = query.filter_by(status=status)
+
+            if low_confidence:
+                query = query.filter(QuestionCLOMapping.confidence_score < 0.6)
+
+            mappings = query.all()
+
+            return {
+                'mappings': [
+                    {
+                        'id': m.id,
+                        'question_id': m.question_id,
+                        'course_id': m.course_id,
+                        'clo_id': m.clo_id,
+                        'clo_text': m.clo_text,
+                        'confidence_score': m.confidence_score,
+                        'blooms_level': m.blooms_level,
+                        'blooms_confidence': m.blooms_confidence,
+                        'status': m.status,
+                        'question_text': m.question_text,
+                        'question_name': m.question_name,
+                        'all_candidates': m.all_candidates,
+                        'reviewed_by': m.reviewed_by,
+                        'reviewed_at': m.reviewed_at,
+                        'created_at': m.created_at.isoformat() if m.created_at else None
+                    }
+                    for m in mappings
+                ],
+                'count': len(mappings)
+            }, 200
+
+    def patch(self, mapping_id):
+        mapping = QuestionCLOMapping.query.get_or_404(mapping_id)
+
+        data = request.get_json()
+        if not data:
+            return {'error': 'Request body is required'}, 400
+
+        # Update allowed fields
+        if 'status' in data:
+            if data['status'] not in ['unverified', 'approved', 'rejected']:
+                return {'error': 'Invalid status. Must be unverified, approved, or rejected'}, 400
+            mapping.status = data['status']
+            # Set reviewed timestamp if changing status
+            if 'reviewed_by' in data:
+                mapping.reviewed_by = data['reviewed_by']
+            if 'reviewed_at' in data:
+                mapping.reviewed_at = data['reviewed_at']
+
+        if 'clo_id' in data:
+            mapping.clo_id = data['clo_id']
+
+        if 'clo_text' in data:
+            mapping.clo_text = data['clo_text']
+
+        if 'question_text' in data:
+            mapping.question_text = data['question_text']
+
+        db.session.commit()
+
+        return {
+            'id': mapping.id,
+            'question_id': mapping.question_id,
+            'course_id': mapping.course_id,
+            'clo_id': mapping.clo_id,
+            'clo_text': mapping.clo_text,
+            'confidence_score': mapping.confidence_score,
+            'blooms_level': mapping.blooms_level,
+            'blooms_confidence': mapping.blooms_confidence,
+            'status': mapping.status,
+            'question_text': mapping.question_text,
+            'question_name': mapping.question_name,
+            'all_candidates': mapping.all_candidates,
+            'reviewed_by': mapping.reviewed_by,
+            'reviewed_at': mapping.reviewed_at,
+            'created_at': mapping.created_at.isoformat() if mapping.created_at else None
+        }, 200
+
+# Resource for Course CLOs
+class CourseCLOResource(Resource):
+    method_decorators = [require_api_token]
+
+    def get(self, course_id):
+        # Query verified CLOs for the course
+        clos = CLO.query.filter_by(course_id=course_id, verified=True).all()
+
+        return {
+            'clos': [
+                {
+                    'id': clo.id,
+                    'clo_text': clo.text,
+                    'course_id': clo.course_id,
+                    'verified': clo.verified
+                }
+                for clo in clos
+            ],
+            'count': len(clos)
+        }, 200
+
 # --- API Endpoint Registration ---
 api.add_resource(CLOResource, '/api/clos/<int:clo_id>')
 api.add_resource(CLOExtractorResource, '/api/courses/<int:course_id>/extract-clos')
@@ -535,6 +944,11 @@ api.add_resource(CLOMapperResource, '/api/courses/<int:course_id>/map-activities
 api.add_resource(EngagementEventResource, '/api/engagement/events')
 api.add_resource(EngagementEventBatchResource, '/api/engagement/events/batch')
 api.add_resource(EngagementQueryResource, '/api/engagement/query')
+api.add_resource(QuestionClassifyCLOResource, '/api/questions/classify-clo')
+api.add_resource(QuestionClassifyBatchResource, '/api/questions/classify-batch')
+api.add_resource(MoodleXMLExportResource, '/api/questions/export-moodle-xml')
+api.add_resource(QuestionMappingResource, '/api/questions/mappings', '/api/questions/mappings/<int:mapping_id>')
+api.add_resource(CourseCLOResource, '/api/courses/<int:course_id>/clos')
 
 @app.route('/api/demo-extract', methods=['POST'])
 @require_api_token
