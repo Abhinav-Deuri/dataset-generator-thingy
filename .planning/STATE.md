@@ -9,19 +9,19 @@ See: .planning/PROJECT.md (updated 2026-02-08)
 
 ## Current Position
 
-Phase: 2 of 5 (Engagement Data Pipeline) - COMPLETE
-Plan: 3 of 3 in Phase 2
-Status: Phase 2 complete, ready for Phase 3
-Last activity: 2026-02-09 — Phase 2 executed (3 plans, verification passed 6/6)
+Phase: 3 of 5 (Assessment Generation) - IN PROGRESS
+Plan: 1 of 3 in Phase 3
+Status: Phase 3 in progress
+Last activity: 2026-02-09 — Completed 03-01-PLAN.md
 
-Progress: [████░░░░░░] 40%
+Progress: [██████░░░░] 60%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
+- Total plans completed: 6
 - Average duration: ~1.5 min/plan
-- Total execution time: ~7 min
+- Total execution time: ~9 min
 
 **By Phase:**
 
@@ -29,10 +29,11 @@ Progress: [████░░░░░░] 40%
 |-------|-------|-------|----------|
 | 1. Plugin Infrastructure + API Security | 2/2 | Complete | - |
 | 2. Engagement Data Pipeline | 3/3 | Complete | ~2 min |
+| 3. Assessment Generation | 1/3 | In Progress | 2 min |
 
 **Recent Trend:**
-- Last 5 plans: 01-01 (plugin scaffolding), 01-02 (API security), 02-01 (engagement ingestion), 02-02 (Moodle observers), 02-03 (query/time-on-task)
-- Trend: Steady progress, improving velocity
+- Last 5 plans: 01-02 (API security), 02-01 (engagement ingestion), 02-02 (Moodle observers), 02-03 (query/time-on-task), 03-01 (classification API)
+- Trend: Consistent velocity, complex features maintaining ~2 min/plan
 
 *Updated after each plan completion*
 
@@ -59,6 +60,11 @@ Recent decisions affecting current work:
 - 30-minute idle timeout for time-on-task (02-03): Standard learning analytics practice for distinguishing active engagement from idle sessions
 - CLO-based filtering (02-03): Activity.mapped_clos lookup enables outcome-focused engagement analysis
 - Optional time-on-task calculation (02-03): Via include_time_on_task parameter to avoid computation overhead when not needed
+- BART-large-mnli for CLO and Bloom's classification (03-01): Single model for simplicity rather than separate models
+- Low-confidence threshold at 0.6 (03-01): Auto-flag questions below 60% confidence for priority faculty review
+- Store all_candidates JSON (03-01): Show faculty top 2-3 CLO matches ranked by confidence score
+- Dynamic thresholding with top-1 fallback (03-01): Return best match if no label exceeds threshold, prevents zero-result scenarios
+- Denormalize clo_text in QuestionCLOMapping (03-01): Trade storage for query performance, avoid JOINs in review UI
 
 ### Pending Todos
 
@@ -71,9 +77,9 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-09
-Stopped at: Phase 2 complete, all 3 plans executed, verification passed
+Stopped at: Completed 03-01-PLAN.md (Flask classification API)
 Resume file: None
 
 ---
 *State initialized: 2026-02-08*
-*Last updated: 2026-02-09 after Phase 2 completion*
+*Last updated: 2026-02-09 after completing 03-01-PLAN.md*
