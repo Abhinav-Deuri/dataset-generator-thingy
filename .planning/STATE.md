@@ -10,18 +10,18 @@ See: .planning/PROJECT.md (updated 2026-02-08)
 ## Current Position
 
 Phase: 3 of 5 (Assessment Generation) - IN PROGRESS
-Plan: 2 of 3 in Phase 3
-Status: Phase 3 in progress
-Last activity: 2026-02-09 — Completed 03-02-PLAN.md
+Plan: 3 of 3 in Phase 3
+Status: Phase 3 complete
+Last activity: 2026-02-09 — Completed 03-03-PLAN.md
 
-Progress: [███████░░░] 70%
+Progress: [████████░░] 80%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 7
-- Average duration: ~1.7 min/plan
-- Total execution time: ~12 min
+- Total plans completed: 8
+- Average duration: ~2 min/plan
+- Total execution time: ~16 min
 
 **By Phase:**
 
@@ -29,11 +29,11 @@ Progress: [███████░░░] 70%
 |-------|-------|-------|----------|
 | 1. Plugin Infrastructure + API Security | 2/2 | Complete | - |
 | 2. Engagement Data Pipeline | 3/3 | Complete | ~2 min |
-| 3. Assessment Generation | 2/3 | In Progress | 2.5 min |
+| 3. Assessment Generation | 3/3 | Complete | 2.7 min |
 
 **Recent Trend:**
-- Last 5 plans: 02-01 (engagement ingestion), 02-02 (Moodle observers), 02-03 (query/time-on-task), 03-01 (classification API), 03-02 (Moodle assessment infra)
-- Trend: Excellent velocity, infrastructure plans completing quickly (~3 min)
+- Last 5 plans: 02-02 (Moodle observers), 02-03 (query/time-on-task), 03-01 (classification API), 03-02 (Moodle assessment infra), 03-03 (question mapping UI)
+- Trend: Excellent velocity, UI and infrastructure plans completing quickly (~3-4 min)
 
 *Updated after each plan completion*
 
@@ -69,6 +69,10 @@ Recent decisions affecting current work:
 - Status enum: unverified/approved/rejected (03-02): Three-state workflow for faculty review of AI classifications
 - 120-second timeout for classify_batch (03-02): AI classification is computationally expensive, needs longer timeout
 - get_course_clos method (03-02): Retrieves verified CLOs from Flask before triggering classification
+- Upsert pattern for mappings (03-03): Check existing, update or insert to handle re-classification without duplicate errors
+- Inline editing UI (03-03): Toggle between display and edit mode without page reload, save via AJAX
+- Reset status to unverified on CLO change (03-03): Ensures new assignments get reviewed before marked approved
+- Confidence tier color coding (03-03): Green ≥80%, Yellow ≥60%, Red <60% for visual priority indication
 
 ### Pending Todos
 
@@ -81,9 +85,9 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-02-09
-Stopped at: Completed 03-02-PLAN.md (Moodle assessment infrastructure)
+Stopped at: Completed 03-03-PLAN.md (Question mapping and review interface)
 Resume file: None
 
 ---
 *State initialized: 2026-02-08*
-*Last updated: 2026-02-09 after completing 03-02-PLAN.md*
+*Last updated: 2026-02-09 after completing 03-03-PLAN.md*
