@@ -9,8 +9,10 @@ from werkzeug.datastructures import FileStorage
 from datetime import datetime
 import spacy
 from transformers import pipeline
+import torch
+from lxml import etree
 from marshmallow import Schema, fields as ma_fields, validate, ValidationError
-from sqlalchemy import UniqueConstraint
+from sqlalchemy import UniqueConstraint, Index
 from sqlalchemy.exc import IntegrityError
 
 # --- Import your updated custom modules ---
@@ -135,6 +137,29 @@ class EngagementEvent(db.Model):
     def __repr__(self):
         return f"<EngagementEvent {self.event_type} u{self.user_id} t{self.timestamp}>"
 
+class QuestionCLOMapping(db.Model):
+    __tablename__ = 'question_clo_mappings'
+    id = db.Column(db.Integer, primary_key=True)
+    question_id = db.Column(db.Integer, nullable=False, index=True)
+    course_id = db.Column(db.Integer, nullable=False, index=True)
+    clo_id = db.Column(db.Integer, nullable=False, index=True)
+    clo_text = db.Column(db.Text, nullable=False)
+    confidence_score = db.Column(db.Float, nullable=False)
+    blooms_level = db.Column(db.String(50), nullable=False)
+    blooms_confidence = db.Column(db.Float, nullable=False)
+    status = db.Column(db.String(20), nullable=False, default='unverified', index=True)
+    question_text = db.Column(db.Text, nullable=True)
+    question_name = db.Column(db.String(500), nullable=True)
+    all_candidates = db.Column(db.JSON, nullable=True)
+    reviewed_by = db.Column(db.Integer, nullable=True)
+    reviewed_at = db.Column(db.Integer, nullable=True)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    __table_args__ = (
+        UniqueConstraint('question_id', 'course_id', name='uq_question_clo_mapping'),
+    )
+    def __repr__(self):
+        return f"<QuestionCLOMapping q{self.question_id} -> CLO{self.clo_id} ({self.status})>"
+
 
 # --- Marshmallow Schemas ---
 class EngagementEventSchema(Schema):
@@ -147,6 +172,40 @@ class EngagementEventSchema(Schema):
 
 class EngagementEventBatchSchema(Schema):
     events = ma_fields.List(ma_fields.Nested(EngagementEventSchema), required=True)
+
+class QuestionClassifyCLOSchema(Schema):
+    question_text = ma_fields.Str(required=True)
+    clo_texts = ma_fields.List(ma_fields.Str(), required=True)
+    confidence_threshold = ma_fields.Float(load_default=0.5)
+
+class QuestionSchema(Schema):
+    question_id = ma_fields.Int(required=True)
+    question_text = ma_fields.Str(required=True)
+    question_name = ma_fields.Str(load_default='')
+
+class QuestionClassifyBatchSchema(Schema):
+    questions = ma_fields.List(ma_fields.Nested(QuestionSchema), required=True)
+    clo_texts = ma_fields.List(ma_fields.Str(), required=True)
+    clo_ids = ma_fields.List(ma_fields.Int(), required=True)
+    course_id = ma_fields.Int(required=True)
+    confidence_threshold = ma_fields.Float(load_default=0.5)
+
+class AnswerSchema(Schema):
+    text = ma_fields.Str(required=True)
+    fraction = ma_fields.Str(required=True)
+    feedback = ma_fields.Str(load_default='')
+
+class MoodleQuestionSchema(Schema):
+    name = ma_fields.Str(required=True)
+    questiontext = ma_fields.Str(required=True)
+    qtype = ma_fields.Str(required=True, validate=validate.OneOf(['multichoice', 'truefalse', 'shortanswer']))
+    answers = ma_fields.List(ma_fields.Nested(AnswerSchema), load_default=[])
+    clo_id = ma_fields.Int(required=True)
+    clo_text = ma_fields.Str(load_default='')
+    blooms_level = ma_fields.Str(load_default='')
+
+class MoodleXMLExportSchema(Schema):
+    questions = ma_fields.List(ma_fields.Nested(MoodleQuestionSchema), required=True)
 
 
 # --- Time-on-Task Calculation ---
