@@ -9,6 +9,9 @@ from werkzeug.datastructures import FileStorage
 from datetime import datetime
 import spacy
 from transformers import pipeline
+from marshmallow import Schema, fields as ma_fields, validate, ValidationError
+from sqlalchemy import UniqueConstraint
+from sqlalchemy.exc import IntegrityError
 
 # --- Import your updated custom modules ---
 # These will be modified to accept pre-loaded models
@@ -115,6 +118,35 @@ class Activity(db.Model):
 
     def __repr__(self):
         return f"<Activity {self.id} for Course {self.course_id}>"
+
+class EngagementEvent(db.Model):
+    __tablename__ = 'engagement_events'
+    id = db.Column(db.Integer, primary_key=True)
+    event_type = db.Column(db.String(50), nullable=False)
+    timestamp = db.Column(db.Integer, nullable=False)
+    user_id = db.Column(db.Integer, nullable=False)
+    course_id = db.Column(db.Integer, nullable=True)
+    module_id = db.Column(db.Integer, nullable=True)
+    context = db.Column(db.JSON, nullable=True)
+    created_at = db.Column(db.DateTime, default=datetime.utcnow)
+    __table_args__ = (
+        UniqueConstraint('timestamp', 'user_id', 'event_type', 'module_id', name='uq_engagement_event'),
+    )
+    def __repr__(self):
+        return f"<EngagementEvent {self.event_type} u{self.user_id} t{self.timestamp}>"
+
+
+# --- Marshmallow Schemas ---
+class EngagementEventSchema(Schema):
+    event_type = ma_fields.Str(required=True, validate=validate.OneOf(['login', 'module_completion', 'module_viewed']))
+    timestamp = ma_fields.Int(required=True)
+    user_id = ma_fields.Int(required=True)
+    course_id = ma_fields.Int(load_default=None, allow_none=True)
+    module_id = ma_fields.Int(load_default=None, allow_none=True)
+    context = ma_fields.Dict(load_default=None, allow_none=True)
+
+class EngagementEventBatchSchema(Schema):
+    events = ma_fields.List(ma_fields.Nested(EngagementEventSchema), required=True)
 
 
 # --- Request Parsers ---
@@ -280,10 +312,59 @@ class CLOMapperResource(Resource):
         finally:
             os.unlink(temp_pdf_path)
 
+# Resource for Engagement Event Ingestion (Single)
+class EngagementEventResource(Resource):
+    method_decorators = [require_api_token]
+    def post(self):
+        schema = EngagementEventSchema()
+        try:
+            data = schema.load(request.get_json())
+        except ValidationError as err:
+            return {'error': 'Validation error', 'messages': err.messages}, 400
+        event = EngagementEvent(**data)
+        try:
+            db.session.add(event)
+            db.session.commit()
+            return {'status': 'created', 'id': event.id}, 201
+        except IntegrityError:
+            db.session.rollback()
+            return {'status': 'duplicate', 'message': 'Event already recorded'}, 200
+
+# Resource for Engagement Event Ingestion (Batch)
+class EngagementEventBatchResource(Resource):
+    method_decorators = [require_api_token]
+    def post(self):
+        schema = EngagementEventBatchSchema()
+        try:
+            data = schema.load(request.get_json())
+        except ValidationError as err:
+            return {'error': 'Validation error', 'messages': err.messages}, 400
+        events = data['events']
+        inserted = 0
+        duplicates = 0
+        try:
+            db.session.bulk_insert_mappings(EngagementEvent, events)
+            db.session.commit()
+            inserted = len(events)
+        except IntegrityError:
+            db.session.rollback()
+            for event_data in events:
+                event = EngagementEvent(**event_data)
+                try:
+                    db.session.add(event)
+                    db.session.commit()
+                    inserted += 1
+                except IntegrityError:
+                    db.session.rollback()
+                    duplicates += 1
+        return {'status': 'batch_processed', 'inserted': inserted, 'duplicates': duplicates, 'total': len(events)}, 201
+
 # --- API Endpoint Registration ---
 api.add_resource(CLOResource, '/api/clos/<int:clo_id>')
 api.add_resource(CLOExtractorResource, '/api/courses/<int:course_id>/extract-clos')
 api.add_resource(CLOMapperResource, '/api/courses/<int:course_id>/map-activities')
+api.add_resource(EngagementEventResource, '/api/engagement/events')
+api.add_resource(EngagementEventBatchResource, '/api/engagement/events/batch')
 
 @app.route('/api/demo-extract', methods=['POST'])
 @require_api_token
