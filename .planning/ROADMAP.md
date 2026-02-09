@@ -14,7 +14,7 @@ Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Plugin Infrastructure + API Security** - Moodle plugin scaffolding with secure Flask API
 - [x] **Phase 2: Engagement Data Pipeline** - Real-time event capture with batch fallback
-- [ ] **Phase 3: Assessment Generation** - Auto-generate and map questions to CLOs
+- [ ] **Phase 3: Assessment Generation** - Map question bank items to CLOs, review/approve, assemble quizzes with CLO gap detection, export as Moodle XML
 - [ ] **Phase 4: Faculty Dashboard** - Raw engagement metrics with CLO visualization
 - [ ] **Phase 5: Learning Content Generation Skeleton** - Future-ready stubs for ML integration
 
@@ -55,23 +55,24 @@ Plans:
 - [x] 02-03-PLAN.md — Engagement query endpoint and time-on-task calculation (GET with filters, 30-min idle timeout)
 
 ### Phase 3: Assessment Generation
-**Goal**: Faculty can generate CLO-aligned assessments from module content and question bank, with all auto-generated questions requiring approval before student use
+**Goal**: Faculty can map existing question bank items to CLOs using zero-shot classification, review and approve mappings through a batch review interface, assemble quizzes with CLO coverage gap detection, and export as Moodle XML
 **Depends on**: Phase 2
-**Requirements**: ASMT-01, ASMT-02, ASMT-03, ASMT-04, ASMT-05, ASMT-06, ASMT-07
+**Requirements**: ASMT-02, ASMT-03, ASMT-04, ASMT-05, ASMT-06, ASMT-07 (ASMT-01 deferred)
 **Success Criteria** (what must be TRUE):
-  1. Faculty can extract multiple-choice questions from module PDFs with automatic CLO tagging
-  2. Faculty can map existing question bank items to CLOs using zero-shot classification
-  3. All generated questions display as "unverified" until faculty approval
-  4. Faculty can review, edit, approve, or reject generated questions through a review interface
-  5. System creates Moodle quizzes from approved questions, selecting by CLO coverage gaps
-  6. Generated questions include confidence scores and Bloom's taxonomy classifications
-  7. Faculty can export assessment generation output as Moodle XML for question bank import
-**Plans**: TBD
+  1. Faculty can map existing question bank items to CLOs using zero-shot classification
+  2. All mapped questions display as "unverified" until faculty approval
+  3. Faculty can review, edit, approve, or reject mapped questions through a batch review interface
+  4. System creates Moodle quizzes from approved questions, selecting by CLO coverage gaps
+  5. Mapped questions include confidence scores and Bloom's taxonomy classifications
+  6. Faculty can export assessment output as Moodle XML for question bank import
+**Plans**: 5 plans
 
 Plans:
-- [ ] 03-01: TBD
-- [ ] 03-02: TBD
-- [ ] 03-03: TBD
+- [ ] 03-01-PLAN.md — Flask classification API + data models (QuestionCLOMapping, classify-clo, classify-batch, Moodle XML export endpoints)
+- [ ] 03-02-PLAN.md — Moodle DB schema + PHP assessment client + navigation hooks + capabilities
+- [ ] 03-03-PLAN.md — Question mapping trigger page + batch review interface (PHP pages, mustache template, AJAX handlers)
+- [ ] 03-04-PLAN.md — Quiz assembly page with CLO gap detection, auto-assembly, direct quiz creation, and XML export
+- [ ] 03-05-PLAN.md — End-to-end verification checkpoint (automated tests + human verification)
 
 ### Phase 4: Faculty Dashboard
 **Goal**: Faculty can view course-level and student-level engagement metrics with CLO coverage analysis, filtered by time period, and exported for external analysis
@@ -110,16 +111,16 @@ Plans:
 ## Progress
 
 **Execution Order:**
-Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
+Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Plugin Infrastructure + API Security | 2/2 | Complete | 2026-02-09 |
 | 2. Engagement Data Pipeline | 3/3 | Complete | 2026-02-09 |
-| 3. Assessment Generation | 0/TBD | Not started | - |
+| 3. Assessment Generation | 0/5 | Not started | - |
 | 4. Faculty Dashboard | 0/TBD | Not started | - |
 | 5. Learning Content Generation Skeleton | 0/TBD | Not started | - |
 
 ---
 *Roadmap created: 2026-02-08*
-*Last updated: 2026-02-09 after Phase 2 completion*
+*Last updated: 2026-02-09 after Phase 3 planning*
