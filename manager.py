@@ -1,8 +1,12 @@
-import requests  
-import json  
+import os
+import requests
+import json
 from typing import List, Dict, Optional
 
-  
+# TLS verification. Set MOODLE_TLS_VERIFY=false only for local development with self-signed certs.
+_TLS_VERIFY = os.environ.get('MOODLE_TLS_VERIFY', 'true').lower() != 'false'
+
+
 class MoodleUserManager:  
     def __init__(self, moodle_url: str, token: str):  
         self.base_url = f"{moodle_url}/webservice/rest/server.php"  
@@ -16,7 +20,7 @@ class MoodleUserManager:
             'moodlewsrestformat': 'json',  
             **params  
         }  
-        response = requests.post(self.base_url, data=data)  
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
         return response.json()  
       
     def create_users(self, users: List[Dict]) -> Dict:  
@@ -71,7 +75,7 @@ class MoodleCourseManager:
             'moodlewsrestformat': 'json',  
             **params  
         }  
-        response = requests.post(self.base_url, data=data)  
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
         return response.json()  
       
     def create_courses(self, courses: List[Dict]) -> Dict:  
@@ -127,7 +131,7 @@ class MoodleActivityManager:
             'moodlewsrestformat': 'json',  
             **params  
         }  
-        response = requests.post(self.base_url, data=data)  
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
         return response.json()  
       
     def upload_file(self, file_path: str, contextid: int = 1) -> Dict:  
@@ -140,7 +144,7 @@ class MoodleActivityManager:
                 'filepath': '/',  
                 'contextid': contextid  
             }  
-            response = requests.post(self.upload_url, files=files, data=data)  
+            response = requests.post(self.upload_url, files=files, data=data, verify=_TLS_VERIFY)
             return response.json()  
       
     def create_assignment(self, course_id: int, name: str, intro: str) -> Dict:  
@@ -196,7 +200,7 @@ class MoodleGradeManager:
             'moodlewsrestformat': 'json',  
             **params  
         }  
-        response = requests.post(self.base_url, data=data)  
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
         return response.json()  
       
     def update_grades(self, grades: List[Dict]) -> Dict:  
@@ -218,9 +222,6 @@ class MoodleGradeManager:
           
         return self._call_api('gradereport_user_get_grade_items', params)  
   
-import requests  
-from typing import List, Dict, Optional  
-  
 class MoodleCLOManager:  
     def __init__(self, moodle_url: str, token: str):  
         self.base_url = f"{moodle_url}/webservice/rest/server.php"  
@@ -234,7 +235,7 @@ class MoodleCLOManager:
             'moodlewsrestformat': 'json',  
             **params  
         }  
-        response = requests.post(self.base_url, data=data)  
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
         return response.json()  
       
     # ===== Competency Framework Management =====  

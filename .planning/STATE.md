@@ -5,32 +5,32 @@
 See: .planning/PROJECT.md (updated 2026-02-08)
 
 **Core value:** Collect and organize student engagement data mapped to CLOs so faculty have clear visibility into how students interact with course material
-**Current focus:** Phase 1 - Plugin Infrastructure + API Security
+**Current focus:** Phase 2 - Engagement Data Pipeline
 
 ## Current Position
 
-Phase: 1 of 5 (Plugin Infrastructure + API Security)
-Plan: 0 of TBD in current phase
-Status: Ready to plan
-Last activity: 2026-02-08 — Roadmap created with 5 phases covering 36 v1 requirements
+Phase: 1 of 5 (Plugin Infrastructure + API Security) - COMPLETE
+Plan: 2 of 2 in Phase 1
+Status: Phase 1 complete, ready for Phase 2
+Last activity: 2026-02-09 — Phase 1 executed (plugin scaffolding + API security hardening)
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [██░░░░░░░░] 20%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
-- Average duration: N/A
-- Total execution time: 0.0 hours
+- Total plans completed: 2
+- Average duration: N/A (first execution)
+- Total execution time: N/A
 
 **By Phase:**
 
 | Phase | Plans | Total | Avg/Plan |
 |-------|-------|-------|----------|
-| - | - | - | - |
+| 1. Plugin Infrastructure + API Security | 2/2 | Complete | - |
 
 **Recent Trend:**
-- Last 5 plans: None yet
+- Last 5 plans: 01-01 (plugin scaffolding), 01-02 (API security)
 - Trend: N/A
 
 *Updated after each plan completion*
@@ -45,6 +45,8 @@ Recent decisions affecting current work:
 - PHP plugin + Flask backend (hybrid): Moodle requires PHP for native UI/hooks; Flask handles NLP/ML processing
 - Data pipeline before predictions: Need clean, reliable engagement data before ML models can be trained
 - Raw metrics dashboard before ML dashboard: Faculty gets immediate value; validates data quality before prediction layer
+- Token auth via env var (ADAPTIVE_LEARNING_API_TOKEN): Simple Bearer token with hmac.compare_digest for timing safety
+- TLS verify with env override (MOODLE_TLS_VERIFY): Defaults to true, can be disabled for local dev with self-signed certs
 
 ### Pending Todos
 
@@ -56,10 +58,10 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-02-08
-Stopped at: Roadmap and STATE.md created
+Last session: 2026-02-09
+Stopped at: Phase 1 complete, both plans executed
 Resume file: None
 
 ---
 *State initialized: 2026-02-08*
-*Last updated: 2026-02-08 after roadmap creation*
+*Last updated: 2026-02-09 after Phase 1 completion*

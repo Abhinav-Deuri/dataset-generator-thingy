@@ -1,7 +1,10 @@
-import requests  
-import json  
+import requests
+import json
 from dotenv import load_dotenv
 import os
+
+# TLS verification. Set MOODLE_TLS_VERIFY=false only for local development with self-signed certs.
+_TLS_VERIFY = os.environ.get('MOODLE_TLS_VERIFY', 'true').lower() != 'false'
   
 class MoodleCompetencyManager:  
     def __init__(self, moodle_url, token):  
@@ -25,7 +28,7 @@ class MoodleCompetencyManager:
         if params:  
             data.update(params)  
           
-        response = requests.post(self.base_url, data=data, verify=False)  
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
         response.raise_for_status()  
         return response.json()  
       

@@ -1,7 +1,10 @@
-import requests  
-import json  
+import requests
+import json
 import os
 from dotenv import load_dotenv
+
+# TLS verification. Set MOODLE_TLS_VERIFY=false only for local development with self-signed certs.
+_TLS_VERIFY = os.environ.get('MOODLE_TLS_VERIFY', 'true').lower() != 'false'
   
 class MoodleCourseManager:  
     def __init__(self, moodle_url, token):  
@@ -23,9 +26,9 @@ class MoodleCourseManager:
             'moodlewsrestformat': 'json',  
             **params  
         }  
-        response = requests.post(self.base_url, data=data)  
-        return response.json()  
-      
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
+        return response.json()
+
     def create_courses(self, courses):  
         """  
         Create courses in Moodle  

@@ -1,6 +1,8 @@
 import os
 import tempfile
-from flask import Flask, request
+import functools
+import hmac
+from flask import Flask, request, jsonify
 from flask_sqlalchemy import SQLAlchemy
 from flask_restful import Resource, Api, reqparse, fields, marshal_with, abort
 from werkzeug.datastructures import FileStorage
@@ -18,7 +20,56 @@ app = Flask(__name__)
 api = Api(app)
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///cloi_api.db'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
+app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max upload
 db = SQLAlchemy(app)
+
+
+# --- Token-based Authentication ---
+def require_api_token(f):
+    """Decorator that requires a valid API token in the Authorization header."""
+    @functools.wraps(f)
+    def decorated(*args, **kwargs):
+        auth_header = request.headers.get('Authorization', '')
+        if not auth_header.startswith('Bearer '):
+            return {'error': 'Missing or malformed Authorization header. Expected: Bearer <token>'}, 401
+        token = auth_header[7:]  # Strip 'Bearer ' prefix
+        expected_token = os.environ.get('ADAPTIVE_LEARNING_API_TOKEN')
+        if not expected_token:
+            return {'error': 'Server misconfiguration: API token not set'}, 500
+        if not hmac.compare_digest(token, expected_token):
+            return {'error': 'Invalid API token'}, 401
+        return f(*args, **kwargs)
+    return decorated
+
+
+# --- JSON Error Handlers ---
+@app.errorhandler(400)
+def bad_request(e):
+    return {'error': 'Bad Request', 'message': str(e.description)}, 400
+
+@app.errorhandler(401)
+def unauthorized(e):
+    return {'error': 'Unauthorized', 'message': str(e.description)}, 401
+
+@app.errorhandler(404)
+def not_found(e):
+    return {'error': 'Not Found', 'message': str(e.description)}, 404
+
+@app.errorhandler(409)
+def conflict(e):
+    return {'error': 'Conflict', 'message': str(e.description)}, 409
+
+@app.errorhandler(413)
+def request_entity_too_large(e):
+    return {'error': 'File Too Large', 'message': 'Upload exceeds maximum size of 16MB'}, 413
+
+@app.errorhandler(500)
+def internal_error(e):
+    return {'error': 'Internal Server Error', 'message': 'An unexpected error occurred'}, 500
+
+@app.errorhandler(503)
+def service_unavailable(e):
+    return {'error': 'Service Unavailable', 'message': str(e.description)}, 503
 
 # --- Pre-load Models for Performance ---
 # Load heavy models once when the app starts
@@ -127,6 +178,8 @@ def get_or_create_course(course_id, course_name=None):
 
 # Resource for managing a single CLO (for verification)
 class CLOResource(Resource):
+    method_decorators = [require_api_token]
+
     @marshal_with(clo_fields)
     def patch(self, clo_id):
         args = clo_verification_parser.parse_args()
@@ -137,6 +190,8 @@ class CLOResource(Resource):
 
 # Resource for CLO Extraction
 class CLOExtractorResource(Resource):
+    method_decorators = [require_api_token]
+
     @marshal_with(clo_fields)
     def post(self, course_id):
         if not NLP_SPACY or not CLASSIFIER_PIPELINE:
@@ -182,6 +237,8 @@ class CLOExtractorResource(Resource):
 
 # Resource for CLO Mapping
 class CLOMapperResource(Resource):
+    method_decorators = [require_api_token]
+
     @marshal_with(activity_fields)
     def post(self, course_id):
         if not NLP_SPACY or not CLASSIFIER_PIPELINE:
@@ -229,6 +286,7 @@ api.add_resource(CLOExtractorResource, '/api/courses/<int:course_id>/extract-clo
 api.add_resource(CLOMapperResource, '/api/courses/<int:course_id>/map-activities')
 
 @app.route('/api/demo-extract', methods=['POST'])
+@require_api_token
 def demo_extract():
     data = request.get_json()
 
@@ -276,9 +334,10 @@ def demo_extract():
 
 @app.route('/')
 def index():
-    return "<h1>CLO Extraction and Mapping API</h1><p>Service is running.</p>"
+    return {'status': 'ok', 'service': 'CLO Extraction and Mapping API'}
 
 if __name__ == '__main__':
     with app.app_context():
         db.create_all()
+    # TODO: Control debug mode via environment variable for production
     app.run(debug=True, port=8000)

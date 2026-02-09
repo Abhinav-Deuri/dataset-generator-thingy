@@ -1,8 +1,11 @@
-import requests  
+import requests
 import json
 import sys
 import os
 from dotenv import load_dotenv
+
+# TLS verification. Set MOODLE_TLS_VERIFY=false only for local development with self-signed certs.
+_TLS_VERIFY = os.environ.get('MOODLE_TLS_VERIFY', 'true').lower() != 'false'
   
 class MoodleUserManager:  
     def __init__(self, moodle_url, token):  
@@ -24,7 +27,7 @@ class MoodleUserManager:
             'moodlewsrestformat': 'json',  
             **params  
         }  
-        response = requests.post(self.base_url, data=data, verify=False)  
+        response = requests.post(self.base_url, data=data, verify=_TLS_VERIFY)
         return response.json()  
       
     def create_users(self, users):  

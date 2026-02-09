@@ -12,7 +12,7 @@ This roadmap delivers a Moodle-integrated adaptive learning system that captures
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Plugin Infrastructure + API Security** - Moodle plugin scaffolding with secure Flask API
+- [x] **Phase 1: Plugin Infrastructure + API Security** - Moodle plugin scaffolding with secure Flask API
 - [ ] **Phase 2: Engagement Data Pipeline** - Real-time event capture with batch fallback
 - [ ] **Phase 3: Assessment Generation** - Auto-generate and map questions to CLOs
 - [ ] **Phase 4: Faculty Dashboard** - Raw engagement metrics with CLO visualization
@@ -33,8 +33,8 @@ Decimal phases appear between their surrounding integers in numeric order.
 **Plans**: 2 plans
 
 Plans:
-- [ ] 01-01-PLAN.md — Moodle plugin scaffolding (version, settings, capabilities, event observers)
-- [ ] 01-02-PLAN.md — Flask API security hardening (auth, error handlers, file validation, TLS fix)
+- [x] 01-01-PLAN.md — Moodle plugin scaffolding (version, settings, capabilities, event observers)
+- [x] 01-02-PLAN.md — Flask API security hardening (auth, error handlers, file validation, TLS fix)
 
 ### Phase 2: Engagement Data Pipeline
 **Goal**: System automatically captures student engagement events (logins, completions, resource views) and stores them queryable by student, course, CLO, and time period
@@ -114,7 +114,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Plugin Infrastructure + API Security | 0/2 | Planning complete | - |
+| 1. Plugin Infrastructure + API Security | 2/2 | Complete | 2026-02-09 |
 | 2. Engagement Data Pipeline | 0/TBD | Not started | - |
 | 3. Assessment Generation | 0/TBD | Not started | - |
 | 4. Faculty Dashboard | 0/TBD | Not started | - |
@@ -122,4 +122,4 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 
 ---
 *Roadmap created: 2026-02-08*
-*Last updated: 2026-02-08 after Phase 1 planning*
+*Last updated: 2026-02-09 after Phase 1 completion*
