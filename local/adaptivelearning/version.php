@@ -18,7 +18,7 @@ defined('MOODLE_INTERNAL') || die();
 
 // Plugin identity
 $plugin->component = 'local_adaptivelearning';
-$plugin->version   = 2026020800;
+$plugin->version   = 2026020900;
 $plugin->requires  = 2024100700;  // Moodle 5.0+
 $plugin->maturity  = MATURITY_ALPHA;
 $plugin->release   = '0.1.0';

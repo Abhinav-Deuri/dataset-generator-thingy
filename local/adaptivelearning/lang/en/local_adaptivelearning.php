@@ -21,3 +21,4 @@ $string['settings_apitoken'] = 'API Authentication Token';
 $string['settings_apitoken_desc'] = 'Token used to authenticate requests to the Flask API';
 $string['adaptivelearning:viewdashboard'] = 'View adaptive learning dashboard';
 $string['adaptivelearning:managecourse'] = 'Manage adaptive learning course settings';
+$string['task_sync_engagement'] = 'Sync engagement events to Flask API';
