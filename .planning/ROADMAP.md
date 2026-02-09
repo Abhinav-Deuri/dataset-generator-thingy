@@ -13,7 +13,7 @@ This roadmap delivers a Moodle-integrated adaptive learning system that captures
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Plugin Infrastructure + API Security** - Moodle plugin scaffolding with secure Flask API
-- [ ] **Phase 2: Engagement Data Pipeline** - Real-time event capture with batch fallback
+- [x] **Phase 2: Engagement Data Pipeline** - Real-time event capture with batch fallback
 - [ ] **Phase 3: Assessment Generation** - Auto-generate and map questions to CLOs
 - [ ] **Phase 4: Faculty Dashboard** - Raw engagement metrics with CLO visualization
 - [ ] **Phase 5: Learning Content Generation Skeleton** - Future-ready stubs for ML integration
@@ -51,8 +51,8 @@ Plans:
 
 Plans:
 - [x] 02-01-PLAN.md — Flask engagement ingestion layer (EngagementEvent model, marshmallow schemas, single + batch POST endpoints)
-- [ ] 02-02-PLAN.md — Moodle event observers and scheduled task (fire-and-forget HTTP, 15-min batch sync fallback)
-- [ ] 02-03-PLAN.md — Engagement query endpoint and time-on-task calculation (GET with filters, 30-min idle timeout)
+- [x] 02-02-PLAN.md — Moodle event observers and scheduled task (fire-and-forget HTTP, 15-min batch sync fallback)
+- [x] 02-03-PLAN.md — Engagement query endpoint and time-on-task calculation (GET with filters, 30-min idle timeout)
 
 ### Phase 3: Assessment Generation
 **Goal**: Faculty can generate CLO-aligned assessments from module content and question bank, with all auto-generated questions requiring approval before student use
@@ -115,11 +115,11 @@ Phases execute in numeric order: 1 → 2 → 3 → 4 → 5
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Plugin Infrastructure + API Security | 2/2 | Complete | 2026-02-09 |
-| 2. Engagement Data Pipeline | 1/3 | In progress | - |
+| 2. Engagement Data Pipeline | 3/3 | Complete | 2026-02-09 |
 | 3. Assessment Generation | 0/TBD | Not started | - |
 | 4. Faculty Dashboard | 0/TBD | Not started | - |
 | 5. Learning Content Generation Skeleton | 0/TBD | Not started | - |
 
 ---
 *Roadmap created: 2026-02-08*
-*Last updated: 2026-02-09 after 02-01 completion*
+*Last updated: 2026-02-09 after Phase 2 completion*
