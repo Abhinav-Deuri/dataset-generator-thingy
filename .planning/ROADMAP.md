@@ -47,12 +47,12 @@ Plans:
   4. System estimates time-on-task per module from page view patterns (30-min idle timeout cap)
   5. Faculty can query engagement events filtered by student, course, CLO, or date range
   6. System recovers from network failures using 15-minute batch sync fallback
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
-- [ ] 02-03: TBD
+- [ ] 02-01-PLAN.md — Flask engagement ingestion layer (EngagementEvent model, marshmallow schemas, single + batch POST endpoints)
+- [ ] 02-02-PLAN.md — Moodle event observers and scheduled task (fire-and-forget HTTP, 15-min batch sync fallback)
+- [ ] 02-03-PLAN.md — Engagement query endpoint and time-on-task calculation (GET with filters, 30-min idle timeout)
 
 ### Phase 3: Assessment Generation
 **Goal**: Faculty can generate CLO-aligned assessments from module content and question bank, with all auto-generated questions requiring approval before student use
