@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<XMLDB PATH="local/adaptivelearning/db" VERSION="20260209" COMMENT="XMLDB file for local_adaptivelearning plugin"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="../../../lib/xmldb/xmldb.xsd"
+>
+  <TABLES>
+    <TABLE NAME="local_adaptivelearning_qclo" COMMENT="Question to CLO mapping with review status">
+      <FIELDS>
+        <FIELD NAME="id" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="true"/>
+        <FIELD NAME="questionid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" COMMENT="Moodle question bank ID"/>
+        <FIELD NAME="courseid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" COMMENT="Moodle course ID"/>
+        <FIELD NAME="cloid" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" COMMENT="CLO ID from Flask database"/>
+        <FIELD NAME="clotext" TYPE="text" NOTNULL="true" SEQUENCE="false" COMMENT="Denormalized CLO text for display"/>
+        <FIELD NAME="confidencescore" TYPE="number" LENGTH="5" NOTNULL="true" DECIMALS="4" SEQUENCE="false" COMMENT="Classification confidence score"/>
+        <FIELD NAME="bloomslevel" TYPE="char" LENGTH="50" NOTNULL="true" SEQUENCE="false" COMMENT="Bloom's taxonomy level"/>
+        <FIELD NAME="bloomsconfidence" TYPE="number" LENGTH="5" NOTNULL="true" DECIMALS="4" SEQUENCE="false" COMMENT="Bloom's classification confidence"/>
+        <FIELD NAME="status" TYPE="char" LENGTH="20" NOTNULL="true" DEFAULT="unverified" SEQUENCE="false" COMMENT="Review status: unverified/approved/rejected"/>
+        <FIELD NAME="questiontext" TYPE="text" NOTNULL="false" SEQUENCE="false" COMMENT="Cached question text for display"/>
+        <FIELD NAME="questionname" TYPE="char" LENGTH="500" NOTNULL="false" SEQUENCE="false" COMMENT="Question name"/>
+        <FIELD NAME="allcandidates" TYPE="text" NOTNULL="false" SEQUENCE="false" COMMENT="JSON string of top 3 CLO candidates"/>
+        <FIELD NAME="reviewedby" TYPE="int" LENGTH="10" NOTNULL="false" SEQUENCE="false" COMMENT="User ID of reviewer"/>
+        <FIELD NAME="reviewedat" TYPE="int" LENGTH="10" NOTNULL="false" SEQUENCE="false" COMMENT="Unix timestamp of review"/>
+        <FIELD NAME="timecreated" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" COMMENT="Unix timestamp of creation"/>
+        <FIELD NAME="timemodified" TYPE="int" LENGTH="10" NOTNULL="true" SEQUENCE="false" COMMENT="Unix timestamp of last modification"/>
+      </FIELDS>
+      <KEYS>
+        <KEY NAME="primary" TYPE="primary" FIELDS="id"/>
+      </KEYS>
+      <INDEXES>
+        <INDEX NAME="ix_questionid" UNIQUE="false" FIELDS="questionid"/>
+        <INDEX NAME="ix_courseid" UNIQUE="false" FIELDS="courseid"/>
+        <INDEX NAME="ix_cloid" UNIQUE="false" FIELDS="cloid"/>
+        <INDEX NAME="ix_status" UNIQUE="false" FIELDS="status"/>
+        <INDEX NAME="uq_question_course" UNIQUE="true" FIELDS="questionid, courseid" COMMENT="Ensure one mapping per question per course"/>
+      </INDEXES>
+    </TABLE>
+  </TABLES>
+</XMLDB>
