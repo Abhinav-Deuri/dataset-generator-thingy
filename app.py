@@ -149,6 +149,39 @@ class EngagementEventBatchSchema(Schema):
     events = ma_fields.List(ma_fields.Nested(EngagementEventSchema), required=True)
 
 
+# --- Time-on-Task Calculation ---
+def calculate_time_on_task(user_id, course_id, module_id=None, start_date=None, end_date=None):
+    """
+    Estimate time-on-task from page view patterns (ENG-04).
+    Algorithm: consecutive module_viewed events, delta capped at 30-min idle timeout.
+    Returns int seconds.
+    """
+    IDLE_TIMEOUT = 30 * 60  # 30 minutes in seconds
+
+    query = EngagementEvent.query.filter(
+        EngagementEvent.event_type == 'module_viewed',
+        EngagementEvent.user_id == user_id,
+        EngagementEvent.course_id == course_id
+    )
+    if module_id:
+        query = query.filter(EngagementEvent.module_id == module_id)
+    if start_date:
+        query = query.filter(EngagementEvent.timestamp >= int(start_date.timestamp()))
+    if end_date:
+        query = query.filter(EngagementEvent.timestamp <= int(end_date.timestamp()))
+
+    events = query.order_by(EngagementEvent.timestamp.asc()).all()
+    if len(events) < 2:
+        return 0
+
+    total_time = 0
+    for i in range(len(events) - 1):
+        delta = events[i + 1].timestamp - events[i].timestamp
+        if 0 < delta <= IDLE_TIMEOUT:
+            total_time += delta
+    return total_time
+
+
 # --- Request Parsers ---
 course_parser = reqparse.RequestParser()
 course_parser.add_argument('name', type=str, required=True, help='Course name cannot be blank')
@@ -359,12 +392,90 @@ class EngagementEventBatchResource(Resource):
                     duplicates += 1
         return {'status': 'batch_processed', 'inserted': inserted, 'duplicates': duplicates, 'total': len(events)}, 201
 
+# Resource for Engagement Query
+class EngagementQueryResource(Resource):
+    method_decorators = [require_api_token]
+
+    def get(self):
+        """Query engagement events with filters."""
+        user_id = request.args.get('user_id', type=int)
+        course_id = request.args.get('course_id', type=int)
+        clo_id = request.args.get('clo_id', type=int)
+        start_date_str = request.args.get('start_date')
+        end_date_str = request.args.get('end_date')
+        event_type = request.args.get('event_type')
+        include_tot = request.args.get('include_time_on_task', '').lower() in ('true', '1', 'yes')
+
+        query = EngagementEvent.query
+
+        if user_id:
+            query = query.filter(EngagementEvent.user_id == user_id)
+        if course_id:
+            query = query.filter(EngagementEvent.course_id == course_id)
+        if event_type:
+            query = query.filter(EngagementEvent.event_type == event_type)
+
+        start_date = None
+        end_date = None
+        if start_date_str:
+            try:
+                start_date = datetime.fromisoformat(start_date_str)
+                query = query.filter(EngagementEvent.timestamp >= int(start_date.timestamp()))
+            except ValueError:
+                return {'error': 'Invalid start_date format. Use ISO 8601 (e.g., 2026-01-01)'}, 400
+        if end_date_str:
+            try:
+                end_date = datetime.fromisoformat(end_date_str)
+                query = query.filter(EngagementEvent.timestamp <= int(end_date.timestamp()))
+            except ValueError:
+                return {'error': 'Invalid end_date format. Use ISO 8601 (e.g., 2026-12-31)'}, 400
+
+        # CLO filtering via Activity.mapped_clos
+        if clo_id:
+            matching_activities = Activity.query.filter(Activity.mapped_clos.isnot(None)).all()
+            clo_label = f"CLO {clo_id}"
+            clo_module_ids = [
+                a.id for a in matching_activities
+                if isinstance(a.mapped_clos, list) and clo_label in a.mapped_clos
+            ]
+            if clo_module_ids:
+                query = query.filter(EngagementEvent.module_id.in_(clo_module_ids))
+            else:
+                return {'events': [], 'count': 0}, 200
+
+        events = query.order_by(EngagementEvent.timestamp.desc()).limit(1000).all()
+
+        result = {
+            'events': [
+                {
+                    'id': e.id,
+                    'event_type': e.event_type,
+                    'user_id': e.user_id,
+                    'course_id': e.course_id,
+                    'module_id': e.module_id,
+                    'timestamp': e.timestamp,
+                    'context': e.context,
+                }
+                for e in events
+            ],
+            'count': len(events),
+        }
+
+        if include_tot and user_id and course_id:
+            result['time_on_task_seconds'] = calculate_time_on_task(
+                user_id=user_id, course_id=course_id,
+                start_date=start_date, end_date=end_date
+            )
+
+        return result, 200
+
 # --- API Endpoint Registration ---
 api.add_resource(CLOResource, '/api/clos/<int:clo_id>')
 api.add_resource(CLOExtractorResource, '/api/courses/<int:course_id>/extract-clos')
 api.add_resource(CLOMapperResource, '/api/courses/<int:course_id>/map-activities')
 api.add_resource(EngagementEventResource, '/api/engagement/events')
 api.add_resource(EngagementEventBatchResource, '/api/engagement/events/batch')
+api.add_resource(EngagementQueryResource, '/api/engagement/query')
 
 @app.route('/api/demo-extract', methods=['POST'])
 @require_api_token
