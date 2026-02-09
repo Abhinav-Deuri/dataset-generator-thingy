@@ -315,7 +315,7 @@ if __name__ == '__main__':
     print(f"Found courses: {courses}")  
       
     # Example 4: Get enrollments for a specific course  
-    enrollments = retriever.get_enrolled_users(course_id=)  
+    enrollments = retriever.get_enrolled_users(course_id=1)  
     print(f"Enrollments: {enrollments}")  
       
     # Example 5: Get all courses for a specific user  
