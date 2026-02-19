@@ -44,6 +44,18 @@ class MoodleUserManager:
           
         return self._call_api('core_user_create_users', params)  
       
+    def batch_create_users(self, users: List[Dict], batch_size: int = 100) -> List[Dict]:
+        """Create users in batches for better performance"""
+        results = []
+        total = len(users)
+        for i in range(0, total, batch_size):
+            batch = users[i:i+batch_size]
+            end = min(i+batch_size, total)
+            print(f"    Creating users {i+1}-{end}/{total}...")
+            result = self.create_users(batch)
+            results.extend(result if isinstance(result, list) else [result])
+        return results
+      
     def get_users(self, criteria: List[Dict]) -> Dict:  
         """Get users by criteria (username, email, etc)"""  
         params = {}  
@@ -90,6 +102,18 @@ class MoodleCourseManager:
           
         return self._call_api('core_course_create_courses', params)  
       
+    def batch_create_courses(self, courses: List[Dict], batch_size: int = 20) -> List[Dict]:
+        """Create courses in batches for better performance"""
+        results = []
+        total = len(courses)
+        for i in range(0, total, batch_size):
+            batch = courses[i:i+batch_size]
+            end = min(i+batch_size, total)
+            print(f"    Creating courses {i+1}-{end}/{total}...")
+            result = self.create_courses(batch)
+            results.extend(result if isinstance(result, list) else [result])
+        return results
+      
     def get_courses(self, course_ids: Optional[List[int]] = None) -> Dict:  
         """Get courses by IDs or all courses"""  
         params = {}  
@@ -116,6 +140,18 @@ class MoodleCourseManager:
             params[f'enrolments[{i}][courseid]'] = enrol['courseid']  
           
         return self._call_api('enrol_manual_enrol_users', params)
+    
+    def batch_enrol_users(self, enrolments: List[Dict], batch_size: int = 500) -> List[Dict]:
+        """Enrol users in batches for better performance"""
+        results = []
+        total = len(enrolments)
+        for i in range(0, total, batch_size):
+            batch = enrolments[i:i+batch_size]
+            end = min(i+batch_size, total)
+            print(f"    Enrolling users {i+1}-{end}/{total}...")
+            result = self.enrol_users(batch)
+            results.extend(result if isinstance(result, list) else [result])
+        return results
     
 
 class MoodleActivityManager:  

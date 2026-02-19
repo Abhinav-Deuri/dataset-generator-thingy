@@ -1,0 +1,2804 @@
+{
+  "clo_grades": [
+    {
+      "course_id": 1,
+      "user_id": 1000,
+      "competency_id": 1,
+      "grade": 91.38,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1000,
+      "competency_id": 2,
+      "grade": 76.38,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1000,
+      "competency_id": 3,
+      "grade": 92.38,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1000,
+      "competency_id": 4,
+      "grade": 87.38,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1001,
+      "competency_id": 1,
+      "grade": 54.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1001,
+      "competency_id": 2,
+      "grade": 51.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1001,
+      "competency_id": 3,
+      "grade": 47.12,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1001,
+      "competency_id": 4,
+      "grade": 41.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1002,
+      "competency_id": 1,
+      "grade": 84.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1002,
+      "competency_id": 2,
+      "grade": 77.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1002,
+      "competency_id": 3,
+      "grade": 76.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1002,
+      "competency_id": 4,
+      "grade": 86.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1003,
+      "competency_id": 1,
+      "grade": 78.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1003,
+      "competency_id": 2,
+      "grade": 68.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1003,
+      "competency_id": 3,
+      "grade": 83.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1003,
+      "competency_id": 4,
+      "grade": 75.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1004,
+      "competency_id": 1,
+      "grade": 99.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1004,
+      "competency_id": 2,
+      "grade": 92.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1004,
+      "competency_id": 3,
+      "grade": 97.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1004,
+      "competency_id": 4,
+      "grade": 93.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1005,
+      "competency_id": 1,
+      "grade": 96.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1005,
+      "competency_id": 2,
+      "grade": 78.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1005,
+      "competency_id": 3,
+      "grade": 95.12,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1005,
+      "competency_id": 4,
+      "grade": 96.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1006,
+      "competency_id": 1,
+      "grade": 75.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1006,
+      "competency_id": 2,
+      "grade": 78.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1006,
+      "competency_id": 3,
+      "grade": 69.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1006,
+      "competency_id": 4,
+      "grade": 75.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1007,
+      "competency_id": 1,
+      "grade": 57.56,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1007,
+      "competency_id": 2,
+      "grade": 53.56,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1007,
+      "competency_id": 3,
+      "grade": 67.56,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1007,
+      "competency_id": 4,
+      "grade": 62.56,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1008,
+      "competency_id": 1,
+      "grade": 88.5,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1008,
+      "competency_id": 2,
+      "grade": 83.5,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1008,
+      "competency_id": 3,
+      "grade": 88.5,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1008,
+      "competency_id": 4,
+      "grade": 82.5,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1009,
+      "competency_id": 1,
+      "grade": 72.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1009,
+      "competency_id": 2,
+      "grade": 80.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1009,
+      "competency_id": 3,
+      "grade": 86.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1009,
+      "competency_id": 4,
+      "grade": 69.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1010,
+      "competency_id": 1,
+      "grade": 84.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1010,
+      "competency_id": 2,
+      "grade": 98.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1010,
+      "competency_id": 3,
+      "grade": 89.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1010,
+      "competency_id": 4,
+      "grade": 100.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1011,
+      "competency_id": 1,
+      "grade": 66.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1011,
+      "competency_id": 2,
+      "grade": 77.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1011,
+      "competency_id": 3,
+      "grade": 64.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1011,
+      "competency_id": 4,
+      "grade": 81.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1012,
+      "competency_id": 1,
+      "grade": 96.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1012,
+      "competency_id": 2,
+      "grade": 80.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1012,
+      "competency_id": 3,
+      "grade": 99.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1012,
+      "competency_id": 4,
+      "grade": 90.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1013,
+      "competency_id": 1,
+      "grade": 68.06,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1013,
+      "competency_id": 2,
+      "grade": 81.06,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1013,
+      "competency_id": 3,
+      "grade": 68.06,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1013,
+      "competency_id": 4,
+      "grade": 83.06,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1014,
+      "competency_id": 1,
+      "grade": 65.75,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1014,
+      "competency_id": 2,
+      "grade": 76.75,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1014,
+      "competency_id": 3,
+      "grade": 65.75,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1014,
+      "competency_id": 4,
+      "grade": 68.75,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1015,
+      "competency_id": 1,
+      "grade": 97.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1015,
+      "competency_id": 2,
+      "grade": 96.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1015,
+      "competency_id": 3,
+      "grade": 86.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1015,
+      "competency_id": 4,
+      "grade": 97.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1016,
+      "competency_id": 1,
+      "grade": 51.44,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1016,
+      "competency_id": 2,
+      "grade": 65.44,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1016,
+      "competency_id": 3,
+      "grade": 56.44,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1016,
+      "competency_id": 4,
+      "grade": 57.44,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1017,
+      "competency_id": 1,
+      "grade": 84.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1017,
+      "competency_id": 2,
+      "grade": 81.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1017,
+      "competency_id": 3,
+      "grade": 81.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1017,
+      "competency_id": 4,
+      "grade": 91.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1018,
+      "competency_id": 1,
+      "grade": 85.19,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1018,
+      "competency_id": 2,
+      "grade": 83.19,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1018,
+      "competency_id": 3,
+      "grade": 76.19,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1018,
+      "competency_id": 4,
+      "grade": 80.19,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1019,
+      "competency_id": 1,
+      "grade": 61.62,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1019,
+      "competency_id": 2,
+      "grade": 73.62,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1019,
+      "competency_id": 3,
+      "grade": 76.62,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 1,
+      "user_id": 1019,
+      "competency_id": 4,
+      "grade": 62.62,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1020,
+      "competency_id": 5,
+      "grade": 74.56,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1020,
+      "competency_id": 6,
+      "grade": 65.56,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1020,
+      "competency_id": 7,
+      "grade": 71.56,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1020,
+      "competency_id": 8,
+      "grade": 60.56,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1021,
+      "competency_id": 5,
+      "grade": 70.56,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1021,
+      "competency_id": 6,
+      "grade": 68.56,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1021,
+      "competency_id": 7,
+      "grade": 57.56,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1021,
+      "competency_id": 8,
+      "grade": 59.56,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1022,
+      "competency_id": 5,
+      "grade": 90.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1022,
+      "competency_id": 6,
+      "grade": 87.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1022,
+      "competency_id": 7,
+      "grade": 88.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1022,
+      "competency_id": 8,
+      "grade": 88.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1023,
+      "competency_id": 5,
+      "grade": 68.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1023,
+      "competency_id": 6,
+      "grade": 73.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1023,
+      "competency_id": 7,
+      "grade": 64.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1023,
+      "competency_id": 8,
+      "grade": 79.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1024,
+      "competency_id": 5,
+      "grade": 83.56,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1024,
+      "competency_id": 6,
+      "grade": 81.56,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1024,
+      "competency_id": 7,
+      "grade": 79.56,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1024,
+      "competency_id": 8,
+      "grade": 83.56,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1025,
+      "competency_id": 5,
+      "grade": 80.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1025,
+      "competency_id": 6,
+      "grade": 79.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1025,
+      "competency_id": 7,
+      "grade": 64.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1025,
+      "competency_id": 8,
+      "grade": 63.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1026,
+      "competency_id": 5,
+      "grade": 84.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1026,
+      "competency_id": 6,
+      "grade": 93.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1026,
+      "competency_id": 7,
+      "grade": 96.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1026,
+      "competency_id": 8,
+      "grade": 88.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1027,
+      "competency_id": 5,
+      "grade": 86.38,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1027,
+      "competency_id": 6,
+      "grade": 100.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1027,
+      "competency_id": 7,
+      "grade": 87.38,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1027,
+      "competency_id": 8,
+      "grade": 91.38,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1028,
+      "competency_id": 5,
+      "grade": 77.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1028,
+      "competency_id": 6,
+      "grade": 70.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1028,
+      "competency_id": 7,
+      "grade": 71.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1028,
+      "competency_id": 8,
+      "grade": 89.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1029,
+      "competency_id": 5,
+      "grade": 78.06,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1029,
+      "competency_id": 6,
+      "grade": 81.06,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1029,
+      "competency_id": 7,
+      "grade": 77.06,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1029,
+      "competency_id": 8,
+      "grade": 81.06,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1030,
+      "competency_id": 5,
+      "grade": 49.5,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1030,
+      "competency_id": 6,
+      "grade": 40.5,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1030,
+      "competency_id": 7,
+      "grade": 37.5,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1030,
+      "competency_id": 8,
+      "grade": 45.5,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1031,
+      "competency_id": 5,
+      "grade": 88.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1031,
+      "competency_id": 6,
+      "grade": 84.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1031,
+      "competency_id": 7,
+      "grade": 90.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1031,
+      "competency_id": 8,
+      "grade": 75.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1032,
+      "competency_id": 5,
+      "grade": 78.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1032,
+      "competency_id": 6,
+      "grade": 72.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1032,
+      "competency_id": 7,
+      "grade": 73.12,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1032,
+      "competency_id": 8,
+      "grade": 70.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1033,
+      "competency_id": 5,
+      "grade": 69.38,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1033,
+      "competency_id": 6,
+      "grade": 69.38,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1033,
+      "competency_id": 7,
+      "grade": 62.38,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1033,
+      "competency_id": 8,
+      "grade": 68.38,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1034,
+      "competency_id": 5,
+      "grade": 85.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1034,
+      "competency_id": 6,
+      "grade": 78.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1034,
+      "competency_id": 7,
+      "grade": 68.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1034,
+      "competency_id": 8,
+      "grade": 71.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1035,
+      "competency_id": 5,
+      "grade": 70.75,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1035,
+      "competency_id": 6,
+      "grade": 73.75,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1035,
+      "competency_id": 7,
+      "grade": 79.75,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1035,
+      "competency_id": 8,
+      "grade": 76.75,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1036,
+      "competency_id": 5,
+      "grade": 85.06,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1036,
+      "competency_id": 6,
+      "grade": 74.06,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1036,
+      "competency_id": 7,
+      "grade": 79.06,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1036,
+      "competency_id": 8,
+      "grade": 81.06,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1037,
+      "competency_id": 5,
+      "grade": 67.94,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1037,
+      "competency_id": 6,
+      "grade": 64.94,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1037,
+      "competency_id": 7,
+      "grade": 66.94,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1037,
+      "competency_id": 8,
+      "grade": 63.94,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1038,
+      "competency_id": 5,
+      "grade": 85.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1038,
+      "competency_id": 6,
+      "grade": 88.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1038,
+      "competency_id": 7,
+      "grade": 93.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1038,
+      "competency_id": 8,
+      "grade": 76.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1039,
+      "competency_id": 5,
+      "grade": 72.19,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1039,
+      "competency_id": 6,
+      "grade": 82.19,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1039,
+      "competency_id": 7,
+      "grade": 81.19,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 2,
+      "user_id": 1039,
+      "competency_id": 8,
+      "grade": 71.19,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1040,
+      "competency_id": 9,
+      "grade": 67.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1040,
+      "competency_id": 10,
+      "grade": 66.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1040,
+      "competency_id": 11,
+      "grade": 64.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1040,
+      "competency_id": 12,
+      "grade": 60.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1041,
+      "competency_id": 9,
+      "grade": 63.19,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1041,
+      "competency_id": 10,
+      "grade": 66.19,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1041,
+      "competency_id": 11,
+      "grade": 63.19,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1041,
+      "competency_id": 12,
+      "grade": 58.19,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1042,
+      "competency_id": 9,
+      "grade": 56.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1042,
+      "competency_id": 10,
+      "grade": 72.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1042,
+      "competency_id": 11,
+      "grade": 62.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1042,
+      "competency_id": 12,
+      "grade": 58.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1043,
+      "competency_id": 9,
+      "grade": 98.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1043,
+      "competency_id": 10,
+      "grade": 95.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1043,
+      "competency_id": 11,
+      "grade": 99.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1043,
+      "competency_id": 12,
+      "grade": 96.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1044,
+      "competency_id": 9,
+      "grade": 69.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1044,
+      "competency_id": 10,
+      "grade": 70.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1044,
+      "competency_id": 11,
+      "grade": 76.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1044,
+      "competency_id": 12,
+      "grade": 64.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1045,
+      "competency_id": 9,
+      "grade": 65.88,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1045,
+      "competency_id": 10,
+      "grade": 67.88,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1045,
+      "competency_id": 11,
+      "grade": 63.88,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1045,
+      "competency_id": 12,
+      "grade": 74.88,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1046,
+      "competency_id": 9,
+      "grade": 97.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1046,
+      "competency_id": 10,
+      "grade": 79.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1046,
+      "competency_id": 11,
+      "grade": 97.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1046,
+      "competency_id": 12,
+      "grade": 91.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1047,
+      "competency_id": 9,
+      "grade": 94.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1047,
+      "competency_id": 10,
+      "grade": 96.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1047,
+      "competency_id": 11,
+      "grade": 84.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1047,
+      "competency_id": 12,
+      "grade": 92.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1048,
+      "competency_id": 9,
+      "grade": 65.94,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1048,
+      "competency_id": 10,
+      "grade": 74.94,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1048,
+      "competency_id": 11,
+      "grade": 64.94,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1048,
+      "competency_id": 12,
+      "grade": 79.94,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1049,
+      "competency_id": 9,
+      "grade": 85.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1049,
+      "competency_id": 10,
+      "grade": 95.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1049,
+      "competency_id": 11,
+      "grade": 86.12,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1049,
+      "competency_id": 12,
+      "grade": 82.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1050,
+      "competency_id": 9,
+      "grade": 77.44,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1050,
+      "competency_id": 10,
+      "grade": 72.44,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1050,
+      "competency_id": 11,
+      "grade": 66.44,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1050,
+      "competency_id": 12,
+      "grade": 79.44,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1051,
+      "competency_id": 9,
+      "grade": 48.88,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1051,
+      "competency_id": 10,
+      "grade": 55.88,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1051,
+      "competency_id": 11,
+      "grade": 54.88,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1051,
+      "competency_id": 12,
+      "grade": 48.88,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1052,
+      "competency_id": 9,
+      "grade": 86.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1052,
+      "competency_id": 10,
+      "grade": 89.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1052,
+      "competency_id": 11,
+      "grade": 83.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1052,
+      "competency_id": 12,
+      "grade": 97.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1053,
+      "competency_id": 9,
+      "grade": 93.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1053,
+      "competency_id": 10,
+      "grade": 93.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1053,
+      "competency_id": 11,
+      "grade": 87.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1053,
+      "competency_id": 12,
+      "grade": 83.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1054,
+      "competency_id": 9,
+      "grade": 98.94,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1054,
+      "competency_id": 10,
+      "grade": 81.94,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1054,
+      "competency_id": 11,
+      "grade": 91.94,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1054,
+      "competency_id": 12,
+      "grade": 97.94,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1055,
+      "competency_id": 9,
+      "grade": 78.75,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1055,
+      "competency_id": 10,
+      "grade": 88.75,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1055,
+      "competency_id": 11,
+      "grade": 86.75,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1055,
+      "competency_id": 12,
+      "grade": 95.75,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1056,
+      "competency_id": 9,
+      "grade": 86.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1056,
+      "competency_id": 10,
+      "grade": 85.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1056,
+      "competency_id": 11,
+      "grade": 90.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1056,
+      "competency_id": 12,
+      "grade": 80.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1057,
+      "competency_id": 9,
+      "grade": 82.5,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1057,
+      "competency_id": 10,
+      "grade": 80.5,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1057,
+      "competency_id": 11,
+      "grade": 70.5,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1057,
+      "competency_id": 12,
+      "grade": 85.5,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1058,
+      "competency_id": 9,
+      "grade": 72.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1058,
+      "competency_id": 10,
+      "grade": 81.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1058,
+      "competency_id": 11,
+      "grade": 64.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1058,
+      "competency_id": 12,
+      "grade": 80.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1059,
+      "competency_id": 9,
+      "grade": 68.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1059,
+      "competency_id": 10,
+      "grade": 67.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1059,
+      "competency_id": 11,
+      "grade": 53.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 3,
+      "user_id": 1059,
+      "competency_id": 12,
+      "grade": 55.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1060,
+      "competency_id": 13,
+      "grade": 73.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1060,
+      "competency_id": 14,
+      "grade": 75.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1060,
+      "competency_id": 15,
+      "grade": 79.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1060,
+      "competency_id": 16,
+      "grade": 72.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1061,
+      "competency_id": 13,
+      "grade": 88.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1061,
+      "competency_id": 14,
+      "grade": 76.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1061,
+      "competency_id": 15,
+      "grade": 77.12,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1061,
+      "competency_id": 16,
+      "grade": 77.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1062,
+      "competency_id": 13,
+      "grade": 95.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1062,
+      "competency_id": 14,
+      "grade": 93.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1062,
+      "competency_id": 15,
+      "grade": 97.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1062,
+      "competency_id": 16,
+      "grade": 91.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1063,
+      "competency_id": 13,
+      "grade": 69.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1063,
+      "competency_id": 14,
+      "grade": 85.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1063,
+      "competency_id": 15,
+      "grade": 80.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1063,
+      "competency_id": 16,
+      "grade": 68.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1064,
+      "competency_id": 13,
+      "grade": 71.75,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1064,
+      "competency_id": 14,
+      "grade": 59.75,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1064,
+      "competency_id": 15,
+      "grade": 58.75,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1064,
+      "competency_id": 16,
+      "grade": 68.75,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1065,
+      "competency_id": 13,
+      "grade": 79.19,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1065,
+      "competency_id": 14,
+      "grade": 84.19,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1065,
+      "competency_id": 15,
+      "grade": 80.19,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1065,
+      "competency_id": 16,
+      "grade": 94.19,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1066,
+      "competency_id": 13,
+      "grade": 94.5,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1066,
+      "competency_id": 14,
+      "grade": 100.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1066,
+      "competency_id": 15,
+      "grade": 98.5,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1066,
+      "competency_id": 16,
+      "grade": 94.5,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1067,
+      "competency_id": 13,
+      "grade": 83.5,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1067,
+      "competency_id": 14,
+      "grade": 86.5,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1067,
+      "competency_id": 15,
+      "grade": 88.5,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1067,
+      "competency_id": 16,
+      "grade": 86.5,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1068,
+      "competency_id": 13,
+      "grade": 76.38,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1068,
+      "competency_id": 14,
+      "grade": 78.38,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1068,
+      "competency_id": 15,
+      "grade": 78.38,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1068,
+      "competency_id": 16,
+      "grade": 83.38,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1069,
+      "competency_id": 13,
+      "grade": 78.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1069,
+      "competency_id": 14,
+      "grade": 68.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1069,
+      "competency_id": 15,
+      "grade": 81.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1069,
+      "competency_id": 16,
+      "grade": 65.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1070,
+      "competency_id": 13,
+      "grade": 64.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1070,
+      "competency_id": 14,
+      "grade": 53.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1070,
+      "competency_id": 15,
+      "grade": 64.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1070,
+      "competency_id": 16,
+      "grade": 59.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1071,
+      "competency_id": 13,
+      "grade": 88.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1071,
+      "competency_id": 14,
+      "grade": 97.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1071,
+      "competency_id": 15,
+      "grade": 86.12,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1071,
+      "competency_id": 16,
+      "grade": 78.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1072,
+      "competency_id": 13,
+      "grade": 83.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1072,
+      "competency_id": 14,
+      "grade": 66.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1072,
+      "competency_id": 15,
+      "grade": 70.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1072,
+      "competency_id": 16,
+      "grade": 80.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1073,
+      "competency_id": 13,
+      "grade": 100.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1073,
+      "competency_id": 14,
+      "grade": 99.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1073,
+      "competency_id": 15,
+      "grade": 100.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1073,
+      "competency_id": 16,
+      "grade": 98.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1074,
+      "competency_id": 13,
+      "grade": 80.75,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1074,
+      "competency_id": 14,
+      "grade": 85.75,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1074,
+      "competency_id": 15,
+      "grade": 69.75,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1074,
+      "competency_id": 16,
+      "grade": 82.75,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1075,
+      "competency_id": 13,
+      "grade": 49.31,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1075,
+      "competency_id": 14,
+      "grade": 66.31,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1075,
+      "competency_id": 15,
+      "grade": 63.31,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1075,
+      "competency_id": 16,
+      "grade": 62.31,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1076,
+      "competency_id": 13,
+      "grade": 58.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1076,
+      "competency_id": 14,
+      "grade": 60.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1076,
+      "competency_id": 15,
+      "grade": 69.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1076,
+      "competency_id": 16,
+      "grade": 56.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1077,
+      "competency_id": 13,
+      "grade": 83.94,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1077,
+      "competency_id": 14,
+      "grade": 87.94,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1077,
+      "competency_id": 15,
+      "grade": 95.94,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1077,
+      "competency_id": 16,
+      "grade": 78.94,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1078,
+      "competency_id": 13,
+      "grade": 92.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1078,
+      "competency_id": 14,
+      "grade": 86.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1078,
+      "competency_id": 15,
+      "grade": 93.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1078,
+      "competency_id": 16,
+      "grade": 85.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1079,
+      "competency_id": 13,
+      "grade": 96.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1079,
+      "competency_id": 14,
+      "grade": 84.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1079,
+      "competency_id": 15,
+      "grade": 82.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 4,
+      "user_id": 1079,
+      "competency_id": 16,
+      "grade": 88.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1080,
+      "competency_id": 17,
+      "grade": 100.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1080,
+      "competency_id": 18,
+      "grade": 100.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1080,
+      "competency_id": 19,
+      "grade": 90.06,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1080,
+      "competency_id": 20,
+      "grade": 100.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1081,
+      "competency_id": 17,
+      "grade": 92.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1081,
+      "competency_id": 18,
+      "grade": 93.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1081,
+      "competency_id": 19,
+      "grade": 100.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1081,
+      "competency_id": 20,
+      "grade": 98.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1082,
+      "competency_id": 17,
+      "grade": 80.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1082,
+      "competency_id": 18,
+      "grade": 64.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1082,
+      "competency_id": 19,
+      "grade": 75.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1082,
+      "competency_id": 20,
+      "grade": 61.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1083,
+      "competency_id": 17,
+      "grade": 88.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1083,
+      "competency_id": 18,
+      "grade": 74.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1083,
+      "competency_id": 19,
+      "grade": 78.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1083,
+      "competency_id": 20,
+      "grade": 87.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1084,
+      "competency_id": 17,
+      "grade": 61.25,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1084,
+      "competency_id": 18,
+      "grade": 68.25,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1084,
+      "competency_id": 19,
+      "grade": 63.25,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1084,
+      "competency_id": 20,
+      "grade": 61.25,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1085,
+      "competency_id": 17,
+      "grade": 96.75,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1085,
+      "competency_id": 18,
+      "grade": 94.75,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1085,
+      "competency_id": 19,
+      "grade": 89.75,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1085,
+      "competency_id": 20,
+      "grade": 100.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1086,
+      "competency_id": 17,
+      "grade": 68.06,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1086,
+      "competency_id": 18,
+      "grade": 76.06,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1086,
+      "competency_id": 19,
+      "grade": 78.06,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1086,
+      "competency_id": 20,
+      "grade": 78.06,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1087,
+      "competency_id": 17,
+      "grade": 72.69,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1087,
+      "competency_id": 18,
+      "grade": 89.69,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1087,
+      "competency_id": 19,
+      "grade": 82.69,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1087,
+      "competency_id": 20,
+      "grade": 89.69,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1088,
+      "competency_id": 17,
+      "grade": 79.19,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1088,
+      "competency_id": 18,
+      "grade": 93.19,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1088,
+      "competency_id": 19,
+      "grade": 88.19,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1088,
+      "competency_id": 20,
+      "grade": 96.19,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1089,
+      "competency_id": 17,
+      "grade": 68.81,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1089,
+      "competency_id": 18,
+      "grade": 63.81,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1089,
+      "competency_id": 19,
+      "grade": 60.81,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1089,
+      "competency_id": 20,
+      "grade": 66.81,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1090,
+      "competency_id": 17,
+      "grade": 84.12,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1090,
+      "competency_id": 18,
+      "grade": 80.12,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1090,
+      "competency_id": 19,
+      "grade": 72.12,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1090,
+      "competency_id": 20,
+      "grade": 90.12,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1091,
+      "competency_id": 17,
+      "grade": 74.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1091,
+      "competency_id": 18,
+      "grade": 87.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1091,
+      "competency_id": 19,
+      "grade": 73.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1091,
+      "competency_id": 20,
+      "grade": 86.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1092,
+      "competency_id": 17,
+      "grade": 74.44,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1092,
+      "competency_id": 18,
+      "grade": 67.44,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1092,
+      "competency_id": 19,
+      "grade": 65.44,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1092,
+      "competency_id": 20,
+      "grade": 72.44,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1093,
+      "competency_id": 17,
+      "grade": 72.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1093,
+      "competency_id": 18,
+      "grade": 69.0,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1093,
+      "competency_id": 19,
+      "grade": 72.0,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1093,
+      "competency_id": 20,
+      "grade": 79.0,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1094,
+      "competency_id": 17,
+      "grade": 84.44,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1094,
+      "competency_id": 18,
+      "grade": 89.44,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1094,
+      "competency_id": 19,
+      "grade": 83.44,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1094,
+      "competency_id": 20,
+      "grade": 74.44,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1095,
+      "competency_id": 17,
+      "grade": 75.19,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1095,
+      "competency_id": 18,
+      "grade": 83.19,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1095,
+      "competency_id": 19,
+      "grade": 74.19,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1095,
+      "competency_id": 20,
+      "grade": 66.19,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1096,
+      "competency_id": 17,
+      "grade": 85.06,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1096,
+      "competency_id": 18,
+      "grade": 79.06,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1096,
+      "competency_id": 19,
+      "grade": 74.06,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1096,
+      "competency_id": 20,
+      "grade": 85.06,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1097,
+      "competency_id": 17,
+      "grade": 75.5,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1097,
+      "competency_id": 18,
+      "grade": 62.5,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1097,
+      "competency_id": 19,
+      "grade": 70.5,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1097,
+      "competency_id": 20,
+      "grade": 72.5,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1098,
+      "competency_id": 17,
+      "grade": 87.5,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1098,
+      "competency_id": 18,
+      "grade": 80.5,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1098,
+      "competency_id": 19,
+      "grade": 90.5,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1098,
+      "competency_id": 20,
+      "grade": 85.5,
+      "note": "Auto-imported CLO4 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1099,
+      "competency_id": 17,
+      "grade": 100.0,
+      "note": "Auto-imported CLO1 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1099,
+      "competency_id": 18,
+      "grade": 98.38,
+      "note": "Auto-imported CLO2 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1099,
+      "competency_id": 19,
+      "grade": 88.38,
+      "note": "Auto-imported CLO3 score"
+    },
+    {
+      "course_id": 5,
+      "user_id": 1099,
+      "competency_id": 20,
+      "grade": 99.38,
+      "note": "Auto-imported CLO4 score"
+    }
+  ]
+}

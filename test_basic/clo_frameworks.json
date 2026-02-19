@@ -1,0 +1,34 @@
+{
+  "clo_frameworks": [
+    {
+      "framework_id": 1,
+      "shortname": "1_Framework",
+      "idnumber": "1_FW_2025",
+      "description": "Competency framework for 1"
+    },
+    {
+      "framework_id": 2,
+      "shortname": "2_Framework",
+      "idnumber": "2_FW_2025",
+      "description": "Competency framework for 2"
+    },
+    {
+      "framework_id": 3,
+      "shortname": "3_Framework",
+      "idnumber": "3_FW_2025",
+      "description": "Competency framework for 3"
+    },
+    {
+      "framework_id": 4,
+      "shortname": "4_Framework",
+      "idnumber": "4_FW_2025",
+      "description": "Competency framework for 4"
+    },
+    {
+      "framework_id": 5,
+      "shortname": "5_Framework",
+      "idnumber": "5_FW_2025",
+      "description": "Competency framework for 5"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "courses": [
+    {
+      "courseid": 1,
+      "fullname": "Advanced Mobile Development",
+      "shortname": "1",
+      "categoryid": 1,
+      "summary": "Advanced Mobile Development — core topics in Mobile Development."
+    },
+    {
+      "courseid": 2,
+      "fullname": "Fundamentals of Artificial Intelligence",
+      "shortname": "2",
+      "categoryid": 1,
+      "summary": "Fundamentals of Artificial Intelligence — core topics in Artificial Intelligence."
+    },
+    {
+      "courseid": 3,
+      "fullname": "Introduction to Human-Computer Interaction",
+      "shortname": "3",
+      "categoryid": 1,
+      "summary": "Introduction to Human-Computer Interaction — core topics in Human-Computer Interaction."
+    },
+    {
+      "courseid": 4,
+      "fullname": "Introduction to Cloud Computing",
+      "shortname": "4",
+      "categoryid": 1,
+      "summary": "Introduction to Cloud Computing — core topics in Cloud Computing."
+    },
+    {
+      "courseid": 5,
+      "fullname": "Databases: Theory & Practice",
+      "shortname": "5",
+      "categoryid": 1,
+      "summary": "Databases: Theory & Practice — core topics in Databases."
+    }
+  ]
+}

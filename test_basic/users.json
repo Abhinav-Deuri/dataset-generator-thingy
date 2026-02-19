@@ -1,0 +1,1054 @@
+{
+  "users": [
+    {
+      "userid": 1000,
+      "username": "achaudhary",
+      "firstname": "Amit",
+      "lastname": "Chaudhary",
+      "email": "achaudhary@example.edu",
+      "password": "b4QDUo1eOj$r",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1001,
+      "username": "spandey",
+      "firstname": "Shaurya",
+      "lastname": "Pandey",
+      "email": "spandey@example.edu",
+      "password": "Vb4I2m@xzrbd",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1002,
+      "username": "kgupta",
+      "firstname": "Kavya",
+      "lastname": "Gupta",
+      "email": "kgupta@example.edu",
+      "password": "X%eXGCIJ8*$z",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1003,
+      "username": "mnambiar",
+      "firstname": "Mohan",
+      "lastname": "Nambiar",
+      "email": "mnambiar@example.edu",
+      "password": "GpT9y1@Unq3Z",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1004,
+      "username": "akumar",
+      "firstname": "Arjun",
+      "lastname": "Kumar",
+      "email": "akumar@example.edu",
+      "password": "D@AceO6&1CjW",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1005,
+      "username": "vjoshi",
+      "firstname": "Vikram",
+      "lastname": "Joshi",
+      "email": "vjoshi@example.edu",
+      "password": "@(rS6P85U26L",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1006,
+      "username": "niyer",
+      "firstname": "Nikhil",
+      "lastname": "Iyer",
+      "email": "niyer@example.edu",
+      "password": "y@61kcpSvETA",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1007,
+      "username": "ajain",
+      "firstname": "Amit",
+      "lastname": "Jain",
+      "email": "ajain@example.edu",
+      "password": "7iEntuJ2)VFW",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1008,
+      "username": "lnair",
+      "firstname": "Leela",
+      "lastname": "Nair",
+      "email": "lnair@example.edu",
+      "password": "iOW4j^MqYFiJ",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1009,
+      "username": "rfernandes",
+      "firstname": "Riya",
+      "lastname": "Fernandes",
+      "email": "rfernandes@example.edu",
+      "password": "iWS5b6%g7x%u",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1010,
+      "username": "anambiar",
+      "firstname": "Arjun",
+      "lastname": "Nambiar",
+      "email": "anambiar@example.edu",
+      "password": "UU&n(3zhdsk8",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1011,
+      "username": "areddy",
+      "firstname": "Anjali",
+      "lastname": "Reddy",
+      "email": "areddy@example.edu",
+      "password": "t^Tv9kUee!uF",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1012,
+      "username": "ktiwari",
+      "firstname": "Kavya",
+      "lastname": "Tiwari",
+      "email": "ktiwari@example.edu",
+      "password": ")I#6NxU5mGQ7",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1013,
+      "username": "djain",
+      "firstname": "Divya",
+      "lastname": "Jain",
+      "email": "djain@example.edu",
+      "password": "4O)RlD8uyUAq",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1014,
+      "username": "ayadav",
+      "firstname": "Aarya",
+      "lastname": "Yadav",
+      "email": "ayadav@example.edu",
+      "password": "&OxZE4jglUjY",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1015,
+      "username": "hbansal",
+      "firstname": "Harsh",
+      "lastname": "Bansal",
+      "email": "hbansal@example.edu",
+      "password": "Y$K)L4pv3Ml1",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1016,
+      "username": "agoel",
+      "firstname": "Aditya",
+      "lastname": "Goel",
+      "email": "agoel@example.edu",
+      "password": "v4LR$34rq*2*",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1017,
+      "username": "jtiwari",
+      "firstname": "Jyoti",
+      "lastname": "Tiwari",
+      "email": "jtiwari@example.edu",
+      "password": "!NtE28u*ih09",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1018,
+      "username": "mnambiar1",
+      "firstname": "Manish",
+      "lastname": "Nambiar",
+      "email": "mnambiar1@example.edu",
+      "password": "A@chj^UL4u68",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1019,
+      "username": "rfonseca",
+      "firstname": "Reyansh",
+      "lastname": "Fonseca",
+      "email": "rfonseca@example.edu",
+      "password": "5hEbGJQd4@$h",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1020,
+      "username": "nyadav",
+      "firstname": "Nikhil",
+      "lastname": "Yadav",
+      "email": "nyadav@example.edu",
+      "password": "N^HKC)8cTVeL",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1021,
+      "username": "vpandey",
+      "firstname": "Varun",
+      "lastname": "Pandey",
+      "email": "vpandey@example.edu",
+      "password": "u^c2oZjn(IK*",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1022,
+      "username": "achopra",
+      "firstname": "Ashok",
+      "lastname": "Chopra",
+      "email": "achopra@example.edu",
+      "password": "JB5#Y%(bi#A1",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1023,
+      "username": "sbose",
+      "firstname": "Sanya",
+      "lastname": "Bose",
+      "email": "sbose@example.edu",
+      "password": "ddX1^!EKVRzw",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1024,
+      "username": "viyer",
+      "firstname": "Vivaan",
+      "lastname": "Iyer",
+      "email": "viyer@example.edu",
+      "password": "T&Ul!cj7vAGq",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1025,
+      "username": "smehta",
+      "firstname": "Sanjay",
+      "lastname": "Mehta",
+      "email": "smehta@example.edu",
+      "password": "L$YAiXSp2x*3",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1026,
+      "username": "pchopra",
+      "firstname": "Pooja",
+      "lastname": "Chopra",
+      "email": "pchopra@example.edu",
+      "password": "mYclvuAWZq8(",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1027,
+      "username": "kkumar",
+      "firstname": "Kavya",
+      "lastname": "Kumar",
+      "email": "kkumar@example.edu",
+      "password": "j7fWCL*UG(63",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1028,
+      "username": "drao",
+      "firstname": "Deepak",
+      "lastname": "Rao",
+      "email": "drao@example.edu",
+      "password": "F^fLTu&3tko&",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1029,
+      "username": "greddy",
+      "firstname": "Geeta",
+      "lastname": "Reddy",
+      "email": "greddy@example.edu",
+      "password": "SBa1#3t!pc&P",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1030,
+      "username": "ssingh",
+      "firstname": "Sneha",
+      "lastname": "Singh",
+      "email": "ssingh@example.edu",
+      "password": "!Hk6F*)Coywy",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1031,
+      "username": "kjoshi",
+      "firstname": "Kartik",
+      "lastname": "Joshi",
+      "email": "kjoshi@example.edu",
+      "password": "j6*l)#BZEn6^",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1032,
+      "username": "achopra1",
+      "firstname": "Aarya",
+      "lastname": "Chopra",
+      "email": "achopra1@example.edu",
+      "password": "u4*bhRajBtW8",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1033,
+      "username": "aeshwar",
+      "firstname": "Arjun",
+      "lastname": "Eshwar",
+      "email": "aeshwar@example.edu",
+      "password": ")oAjOQ7Rg%8S",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1034,
+      "username": "jlal",
+      "firstname": "Jyoti",
+      "lastname": "Lal",
+      "email": "jlal@example.edu",
+      "password": "ok^S2Q)#w8QC",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1035,
+      "username": "nsinha",
+      "firstname": "Naveen",
+      "lastname": "Sinha",
+      "email": "nsinha@example.edu",
+      "password": "P3*zmIJ)04ZQ",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1036,
+      "username": "rgoel",
+      "firstname": "Rahul",
+      "lastname": "Goel",
+      "email": "rgoel@example.edu",
+      "password": "EYO3K&nSH09L",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1037,
+      "username": "afonseca",
+      "firstname": "Anjali",
+      "lastname": "Fonseca",
+      "email": "afonseca@example.edu",
+      "password": ")vXu4^I(3&vY",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1038,
+      "username": "cfernandes",
+      "firstname": "Chhaya",
+      "lastname": "Fernandes",
+      "email": "cfernandes@example.edu",
+      "password": "%pL%f&1y27Vd",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1039,
+      "username": "poberoi",
+      "firstname": "Pooja",
+      "lastname": "Oberoi",
+      "email": "poberoi@example.edu",
+      "password": "ujx*HI3h!lX(",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1040,
+      "username": "sdutta",
+      "firstname": "Sanya",
+      "lastname": "Dutta",
+      "email": "sdutta@example.edu",
+      "password": "m)JC&%2b*^X@",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1041,
+      "username": "achaudhary1",
+      "firstname": "Amit",
+      "lastname": "Chaudhary",
+      "email": "achaudhary1@example.edu",
+      "password": "5b0dy#ZUnZWv",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1042,
+      "username": "rsaxena",
+      "firstname": "Rahul",
+      "lastname": "Saxena",
+      "email": "rsaxena@example.edu",
+      "password": "rAxsPt$6GPiz",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1043,
+      "username": "pbose",
+      "firstname": "Priya",
+      "lastname": "Bose",
+      "email": "pbose@example.edu",
+      "password": "AYGL3I&)t2$$",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1044,
+      "username": "vqureshi",
+      "firstname": "Vihaan",
+      "lastname": "Qureshi",
+      "email": "vqureshi@example.edu",
+      "password": "xgPgKk(Lo9iQ",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1045,
+      "username": "sverma",
+      "firstname": "Swati",
+      "lastname": "Verma",
+      "email": "sverma@example.edu",
+      "password": "^eie$d^)0yPM",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1046,
+      "username": "eeshwar",
+      "firstname": "Esha",
+      "lastname": "Eshwar",
+      "email": "eeshwar@example.edu",
+      "password": "a8z0c#qmMMVM",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1047,
+      "username": "kghosh",
+      "firstname": "Kartik",
+      "lastname": "Ghosh",
+      "email": "kghosh@example.edu",
+      "password": "E1@6x3bc!Gho",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1048,
+      "username": "mbose",
+      "firstname": "Mira",
+      "lastname": "Bose",
+      "email": "mbose@example.edu",
+      "password": "rx3(L^D69@HP",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1049,
+      "username": "koberoi",
+      "firstname": "Kalpana",
+      "lastname": "Oberoi",
+      "email": "koberoi@example.edu",
+      "password": "k6YBIw&6v29K",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1050,
+      "username": "ajain1",
+      "firstname": "Amrita",
+      "lastname": "Jain",
+      "email": "ajain1@example.edu",
+      "password": "5Q8RfcLdBWc$",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1051,
+      "username": "bsaxena",
+      "firstname": "Bhavna",
+      "lastname": "Saxena",
+      "email": "bsaxena@example.edu",
+      "password": "3$W&M3zNstKB",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1052,
+      "username": "niyer1",
+      "firstname": "Nisha",
+      "lastname": "Iyer",
+      "email": "niyer1@example.edu",
+      "password": "8kAV8i)BxPEJ",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1053,
+      "username": "npandey",
+      "firstname": "Nikhil",
+      "lastname": "Pandey",
+      "email": "npandey@example.edu",
+      "password": "fb6j8Teda!U8",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1054,
+      "username": "vsharma",
+      "firstname": "Vivaan",
+      "lastname": "Sharma",
+      "email": "vsharma@example.edu",
+      "password": "R!ZubMY^KFr6",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1055,
+      "username": "kfernandes",
+      "firstname": "Kalpana",
+      "lastname": "Fernandes",
+      "email": "kfernandes@example.edu",
+      "password": "6*O29)CXV9ql",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1056,
+      "username": "fhegde",
+      "firstname": "Fiona",
+      "lastname": "Hegde",
+      "email": "fhegde@example.edu",
+      "password": ")q(#%5#XOzU(",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1057,
+      "username": "mbhat",
+      "firstname": "Meera",
+      "lastname": "Bhat",
+      "email": "mbhat@example.edu",
+      "password": "B4O91#WMOMc4",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1058,
+      "username": "lagarwal",
+      "firstname": "Leela",
+      "lastname": "Agarwal",
+      "email": "lagarwal@example.edu",
+      "password": "AFW^VzS4Jgu*",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1059,
+      "username": "kkumar1",
+      "firstname": "Kabir",
+      "lastname": "Kumar",
+      "email": "kkumar1@example.edu",
+      "password": "hgF2^7AghKjO",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1060,
+      "username": "roberoi",
+      "firstname": "Riya",
+      "lastname": "Oberoi",
+      "email": "roberoi@example.edu",
+      "password": "FfvJ6vFEIe#j",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1061,
+      "username": "gupadhyay",
+      "firstname": "Geeta",
+      "lastname": "Upadhyay",
+      "email": "gupadhyay@example.edu",
+      "password": "M&(z*xjyo956",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1062,
+      "username": "afernandes",
+      "firstname": "Amit",
+      "lastname": "Fernandes",
+      "email": "afernandes@example.edu",
+      "password": "FL$HZ&N9NXdQ",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1063,
+      "username": "dhegde",
+      "firstname": "Divya",
+      "lastname": "Hegde",
+      "email": "dhegde@example.edu",
+      "password": "*Z)41KCNmX%I",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1064,
+      "username": "rwalia",
+      "firstname": "Riya",
+      "lastname": "Walia",
+      "email": "rwalia@example.edu",
+      "password": "*LuP^VK6PaEs",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1065,
+      "username": "bkumar",
+      "firstname": "Bhavna",
+      "lastname": "Kumar",
+      "email": "bkumar@example.edu",
+      "password": "^o2wFIIGYxDw",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1066,
+      "username": "drao1",
+      "firstname": "Diya",
+      "lastname": "Rao",
+      "email": "drao1@example.edu",
+      "password": "oUDqF6r*KSnc",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1067,
+      "username": "sagarwal",
+      "firstname": "Siddharth",
+      "lastname": "Agarwal",
+      "email": "sagarwal@example.edu",
+      "password": "B*%GizJoW1Cw",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1068,
+      "username": "rdubey",
+      "firstname": "Reyansh",
+      "lastname": "Dubey",
+      "email": "rdubey@example.edu",
+      "password": "QL%(MPwBE^J2",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1069,
+      "username": "echopra",
+      "firstname": "Esha",
+      "lastname": "Chopra",
+      "email": "echopra@example.edu",
+      "password": "XJK*J286$ADp",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1070,
+      "username": "rdutta",
+      "firstname": "Riya",
+      "lastname": "Dutta",
+      "email": "rdutta@example.edu",
+      "password": "NKY722Pyt()N",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1071,
+      "username": "rchopra",
+      "firstname": "Rajesh",
+      "lastname": "Chopra",
+      "email": "rchopra@example.edu",
+      "password": "SR41oX9p1EC$",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1072,
+      "username": "areddy1",
+      "firstname": "Ashok",
+      "lastname": "Reddy",
+      "email": "areddy1@example.edu",
+      "password": "I!!j1*q)%#4r",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1073,
+      "username": "avaidya",
+      "firstname": "Arjun",
+      "lastname": "Vaidya",
+      "email": "avaidya@example.edu",
+      "password": "1Z&x&L^auAy3",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1074,
+      "username": "aghosh",
+      "firstname": "Aadhya",
+      "lastname": "Ghosh",
+      "email": "aghosh@example.edu",
+      "password": "POXdIh(45jKy",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1075,
+      "username": "dwalia",
+      "firstname": "Deepa",
+      "lastname": "Walia",
+      "email": "dwalia@example.edu",
+      "password": "sV4v$YlJCfA@",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1076,
+      "username": "izaman",
+      "firstname": "Isha",
+      "lastname": "Zaman",
+      "email": "izaman@example.edu",
+      "password": "B^fO0ajE06h)",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1077,
+      "username": "kwalia",
+      "firstname": "Kavya",
+      "lastname": "Walia",
+      "email": "kwalia@example.edu",
+      "password": "TF$5Xo92hkDg",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1078,
+      "username": "squreshi",
+      "firstname": "Sanjay",
+      "lastname": "Qureshi",
+      "email": "squreshi@example.edu",
+      "password": "1X99tLvV%TK4",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1079,
+      "username": "isharma",
+      "firstname": "Isha",
+      "lastname": "Sharma",
+      "email": "isharma@example.edu",
+      "password": "AbO2&2X3&9Lk",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1080,
+      "username": "sarora",
+      "firstname": "Suresh",
+      "lastname": "Arora",
+      "email": "sarora@example.edu",
+      "password": "8(oKM6twScCM",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1081,
+      "username": "rkapoor",
+      "firstname": "Reyansh",
+      "lastname": "Kapoor",
+      "email": "rkapoor@example.edu",
+      "password": "%mtJTayaV0Vj",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1082,
+      "username": "aoberoi",
+      "firstname": "Amit",
+      "lastname": "Oberoi",
+      "email": "aoberoi@example.edu",
+      "password": "l9JK#d9Cm@i3",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1083,
+      "username": "aiyer",
+      "firstname": "Abhishek",
+      "lastname": "Iyer",
+      "email": "aiyer@example.edu",
+      "password": "rqbi$xPW7&8F",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1084,
+      "username": "iqureshi",
+      "firstname": "Ishaan",
+      "lastname": "Qureshi",
+      "email": "iqureshi@example.edu",
+      "password": "u41)ar*O5$A3",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1085,
+      "username": "ksharma",
+      "firstname": "Karan",
+      "lastname": "Sharma",
+      "email": "ksharma@example.edu",
+      "password": "vg6)hYZJMre%",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1086,
+      "username": "pfernandes",
+      "firstname": "Priya",
+      "lastname": "Fernandes",
+      "email": "pfernandes@example.edu",
+      "password": "09wC5rYs!Fs*",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1087,
+      "username": "rjain",
+      "firstname": "Rohan",
+      "lastname": "Jain",
+      "email": "rjain@example.edu",
+      "password": "twM6olk*@OiX",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1088,
+      "username": "atrivedi",
+      "firstname": "Anjali",
+      "lastname": "Trivedi",
+      "email": "atrivedi@example.edu",
+      "password": "f59iIhgONe0&",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1089,
+      "username": "achaudhary2",
+      "firstname": "Arjun",
+      "lastname": "Chaudhary",
+      "email": "achaudhary2@example.edu",
+      "password": "m7@$P2oH7Udx",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1090,
+      "username": "riyer",
+      "firstname": "Ramesh",
+      "lastname": "Iyer",
+      "email": "riyer@example.edu",
+      "password": "utrj9vNDBo)e",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1091,
+      "username": "vreddy",
+      "firstname": "Varun",
+      "lastname": "Reddy",
+      "email": "vreddy@example.edu",
+      "password": "mp#QM4w)k6%e",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1092,
+      "username": "vdubey",
+      "firstname": "Varun",
+      "lastname": "Dubey",
+      "email": "vdubey@example.edu",
+      "password": "hO$&YFO96Yc^",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1093,
+      "username": "voberoi",
+      "firstname": "Vivaan",
+      "lastname": "Oberoi",
+      "email": "voberoi@example.edu",
+      "password": "oZ%P)xQbj8a5",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1094,
+      "username": "rnair",
+      "firstname": "Rahul",
+      "lastname": "Nair",
+      "email": "rnair@example.edu",
+      "password": "q%X*FmxQ4U*6",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1095,
+      "username": "ntiwari",
+      "firstname": "Nikhil",
+      "lastname": "Tiwari",
+      "email": "ntiwari@example.edu",
+      "password": "$JUfyT9Kxhxz",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1096,
+      "username": "kjoshi1",
+      "firstname": "Kalpana",
+      "lastname": "Joshi",
+      "email": "kjoshi1@example.edu",
+      "password": "7FaE@lXD0&Bz",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1097,
+      "username": "kpatel",
+      "firstname": "Kabir",
+      "lastname": "Patel",
+      "email": "kpatel@example.edu",
+      "password": "0#NfgQKc#S6I",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1098,
+      "username": "squreshi1",
+      "firstname": "Sneha",
+      "lastname": "Qureshi",
+      "email": "squreshi1@example.edu",
+      "password": "vN8dagX%CJVx",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1099,
+      "username": "ilal",
+      "firstname": "Ishaan",
+      "lastname": "Lal",
+      "email": "ilal@example.edu",
+      "password": "jV@Dn6g*GANJ",
+      "auth": "manual",
+      "role": "student"
+    },
+    {
+      "userid": 1100,
+      "username": "iyadav",
+      "firstname": "Ishaan",
+      "lastname": "Yadav",
+      "email": "iyadav@faculty.example.edu",
+      "password": "Q@MI!&E86LNz*8",
+      "auth": "manual",
+      "role": "teacher"
+    },
+    {
+      "userid": 1101,
+      "username": "sgupta",
+      "firstname": "Shaurya",
+      "lastname": "Gupta",
+      "email": "sgupta@faculty.example.edu",
+      "password": "TB6xc$e8C$Ns$)",
+      "auth": "manual",
+      "role": "teacher"
+    },
+    {
+      "userid": 1102,
+      "username": "ajoshi",
+      "firstname": "Amrita",
+      "lastname": "Joshi",
+      "email": "ajoshi@faculty.example.edu",
+      "password": "!Py1tVS%@DS@mI",
+      "auth": "manual",
+      "role": "teacher"
+    },
+    {
+      "userid": 1103,
+      "username": "ktrivedi",
+      "firstname": "Karan",
+      "lastname": "Trivedi",
+      "email": "ktrivedi@faculty.example.edu",
+      "password": "gx@70i(Jq31RvF",
+      "auth": "manual",
+      "role": "teacher"
+    },
+    {
+      "userid": 1104,
+      "username": "sfonseca",
+      "firstname": "Shaurya",
+      "lastname": "Fonseca",
+      "email": "sfonseca@faculty.example.edu",
+      "password": "t80G7%nr7#QKsY",
+      "auth": "manual",
+      "role": "teacher"
+    }
+  ]
+}

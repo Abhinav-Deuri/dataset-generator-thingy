@@ -1,32 +1,197 @@
-{
-  "courses": [
-    {
-      "courseid": 1,
-      "fullname": "Introduction to Human-Computer Interaction",
-      "shortname": "0",
-      "categoryid": 1,
-      "summary": "Introduction to Human-Computer Interaction — core topics in Human-Computer Interaction."
-    },
-    {
-      "courseid": 2,
-      "fullname": "Introduction to Human-Computer Interaction",
-      "shortname": "1",
-      "categoryid": 1,
-      "summary": "Introduction to Human-Computer Interaction — core topics in Human-Computer Interaction."
-    },
-    {
-      "courseid": 3,
-      "fullname": "Introduction to Machine Learning",
-      "shortname": "2",
-      "categoryid": 1,
-      "summary": "Introduction to Machine Learning — core topics in Machine Learning."
-    },
-    {
-      "courseid": 4,
-      "fullname": "Introduction to Algorithms",
-      "shortname": "3",
-      "categoryid": 1,
-      "summary": "Introduction to Algorithms — core topics in Algorithms."
-    }
-  ]
-}
+[
+  {
+    "course_id": 100,
+    "course_code": "SE100",
+    "course_name": "Software Engineering Principles",
+    "semester": "Summer 2024",
+    "credits": 3,
+    "instructor": "Dr. Richard",
+    "department": "Software Engineering",
+    "description": "This course covers the fundamentals of software engineering principles.",
+    "start_date": "2024-06-01",
+    "end_date": "2024-09-19",
+    "max_students": 47
+  },
+  {
+    "course_id": 101,
+    "course_code": "CS110",
+    "course_name": "Operating Systems",
+    "semester": "Fall 2023",
+    "credits": 3,
+    "instructor": "Dr. Sanchez",
+    "department": "Computer Science",
+    "description": "This course covers the fundamentals of operating systems.",
+    "start_date": "2023-08-15",
+    "end_date": "2023-11-16",
+    "max_students": 55
+  },
+  {
+    "course_id": 102,
+    "course_code": "IT120",
+    "course_name": "Mobile App Development",
+    "semester": "Spring 2024",
+    "credits": 3,
+    "instructor": "Dr. Chapman",
+    "department": "Information Technology",
+    "description": "This course covers the fundamentals of mobile app development.",
+    "start_date": "2024-01-15",
+    "end_date": "2024-04-16",
+    "max_students": 51
+  },
+  {
+    "course_id": 103,
+    "course_code": "BA130",
+    "course_name": "Business Intelligence",
+    "semester": "Summer 2024",
+    "credits": 4,
+    "instructor": "Dr. Warren",
+    "department": "Business Analytics",
+    "description": "This course covers the fundamentals of business intelligence.",
+    "start_date": "2024-06-01",
+    "end_date": "2024-09-03",
+    "max_students": 58
+  },
+  {
+    "course_id": 104,
+    "course_code": "CS140",
+    "course_name": "Computer Networks",
+    "semester": "Spring 2024",
+    "credits": 3,
+    "instructor": "Dr. Foster",
+    "department": "Computer Science",
+    "description": "This course covers the fundamentals of computer networks.",
+    "start_date": "2024-01-15",
+    "end_date": "2024-05-05",
+    "max_students": 55
+  },
+  {
+    "course_id": 105,
+    "course_code": "DS150",
+    "course_name": "Digital Marketing Analytics",
+    "semester": "Fall 2024",
+    "credits": 3,
+    "instructor": "Dr. Collins",
+    "department": "Data Science",
+    "description": "This course covers the fundamentals of digital marketing analytics.",
+    "start_date": "2024-08-15",
+    "end_date": "2024-11-13",
+    "max_students": 40
+  },
+  {
+    "course_id": 106,
+    "course_code": "DS160",
+    "course_name": "Machine Learning Basics",
+    "semester": "Spring 2025",
+    "credits": 3,
+    "instructor": "Dr. Morgan",
+    "department": "Data Science",
+    "description": "This course covers the fundamentals of machine learning basics.",
+    "start_date": "2025-01-15",
+    "end_date": "2025-04-16",
+    "max_students": 52
+  },
+  {
+    "course_id": 107,
+    "course_code": "CS170",
+    "course_name": "Artificial Intelligence",
+    "semester": "Summer 2024",
+    "credits": 4,
+    "instructor": "Dr. Cook",
+    "department": "Computer Science",
+    "description": "This course covers the fundamentals of artificial intelligence.",
+    "start_date": "2024-06-01",
+    "end_date": "2024-09-19",
+    "max_students": 53
+  },
+  {
+    "course_id": 108,
+    "course_code": "IT180",
+    "course_name": "Cloud Computing",
+    "semester": "Fall 2023",
+    "credits": 3,
+    "instructor": "Dr. Jackson",
+    "department": "Information Technology",
+    "description": "This course covers the fundamentals of cloud computing.",
+    "start_date": "2023-08-15",
+    "end_date": "2023-11-15",
+    "max_students": 48
+  },
+  {
+    "course_id": 109,
+    "course_code": "CS190",
+    "course_name": "Data Structures and Algorithms",
+    "semester": "Summer 2024",
+    "credits": 3,
+    "instructor": "Dr. Dixon",
+    "department": "Computer Science",
+    "description": "This course covers the fundamentals of data structures and algorithms.",
+    "start_date": "2024-06-01",
+    "end_date": "2024-09-01",
+    "max_students": 44
+  },
+  {
+    "course_id": 110,
+    "course_code": "CY101",
+    "course_name": "Cybersecurity Fundamentals",
+    "semester": "Fall 2024",
+    "credits": 4,
+    "instructor": "Dr. Wilson",
+    "department": "Cybersecurity",
+    "description": "This course covers the fundamentals of cybersecurity fundamentals.",
+    "start_date": "2024-08-15",
+    "end_date": "2024-11-22",
+    "max_students": 47
+  },
+  {
+    "course_id": 111,
+    "course_code": "CS111",
+    "course_name": "Introduction to Python Programming",
+    "semester": "Spring 2025",
+    "credits": 4,
+    "instructor": "Dr. Hicks",
+    "department": "Computer Science",
+    "description": "This course covers the fundamentals of introduction to python programming.",
+    "start_date": "2025-01-15",
+    "end_date": "2025-04-17",
+    "max_students": 43
+  },
+  {
+    "course_id": 112,
+    "course_code": "IT121",
+    "course_name": "Web Development Fundamentals",
+    "semester": "Fall 2024",
+    "credits": 3,
+    "instructor": "Dr. Bullock",
+    "department": "Information Technology",
+    "description": "This course covers the fundamentals of web development fundamentals.",
+    "start_date": "2024-08-15",
+    "end_date": "2024-11-13",
+    "max_students": 40
+  },
+  {
+    "course_id": 113,
+    "course_code": "DS131",
+    "course_name": "Statistics for Data Science",
+    "semester": "Summer 2024",
+    "credits": 4,
+    "instructor": "Dr. Bailey",
+    "department": "Data Science",
+    "description": "This course covers the fundamentals of statistics for data science.",
+    "start_date": "2024-06-01",
+    "end_date": "2024-09-04",
+    "max_students": 44
+  },
+  {
+    "course_id": 114,
+    "course_code": "CS141",
+    "course_name": "Database Management Systems",
+    "semester": "Spring 2024",
+    "credits": 3,
+    "instructor": "Dr. Luna",
+    "department": "Computer Science",
+    "description": "This course covers the fundamentals of database management systems.",
+    "start_date": "2024-01-15",
+    "end_date": "2024-04-14",
+    "max_students": 40
+  }
+]

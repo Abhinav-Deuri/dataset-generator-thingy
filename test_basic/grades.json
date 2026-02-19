@@ -1,0 +1,1004 @@
+{
+  "grades": [
+    {
+      "studentid": 1000,
+      "grade": 84.61,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1000,
+      "grade": 87.38,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1001,
+      "grade": 46.92,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1001,
+      "grade": 38.78,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1002,
+      "grade": 96.5,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1002,
+      "grade": 84.75,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1003,
+      "grade": 72.0,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1003,
+      "grade": 78.89,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1004,
+      "grade": 100,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1004,
+      "grade": 100,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1005,
+      "grade": 82.61,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1005,
+      "grade": 94.89,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1006,
+      "grade": 86.21,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1006,
+      "grade": 80.49,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1007,
+      "grade": 66.97,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1007,
+      "grade": 54.65,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1008,
+      "grade": 93.19,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1008,
+      "grade": 80.21,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1009,
+      "grade": 72.35,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1009,
+      "grade": 83.83,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1010,
+      "grade": 88.72,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1010,
+      "grade": 87.04,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1011,
+      "grade": 70.27,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1011,
+      "grade": 70.06,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1012,
+      "grade": 99.35,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1012,
+      "grade": 100,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1013,
+      "grade": 76.07,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1013,
+      "grade": 79.25,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1014,
+      "grade": 56.07,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1014,
+      "grade": 75.53,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1015,
+      "grade": 91.41,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1015,
+      "grade": 98.02,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1016,
+      "grade": 50.81,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1016,
+      "grade": 61.06,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1017,
+      "grade": 80.28,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1017,
+      "grade": 78.64,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1018,
+      "grade": 92.08,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1018,
+      "grade": 92.71,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1019,
+      "grade": 60.83,
+      "assignmentid": 1
+    },
+    {
+      "studentid": 1019,
+      "grade": 75.88,
+      "assignmentid": 2
+    },
+    {
+      "studentid": 1020,
+      "grade": 75.36,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1020,
+      "grade": 58.93,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1021,
+      "grade": 72.55,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1021,
+      "grade": 70.41,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1022,
+      "grade": 69.07,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1022,
+      "grade": 77.61,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1023,
+      "grade": 51.31,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1023,
+      "grade": 71.17,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1024,
+      "grade": 89.94,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1024,
+      "grade": 82.12,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1025,
+      "grade": 70.71,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1025,
+      "grade": 71.36,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1026,
+      "grade": 87.84,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1026,
+      "grade": 96.11,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1027,
+      "grade": 95.71,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1027,
+      "grade": 100,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1028,
+      "grade": 96.0,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1028,
+      "grade": 88.38,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1029,
+      "grade": 82.82,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1029,
+      "grade": 65.27,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1030,
+      "grade": 42.54,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1030,
+      "grade": 46.67,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1031,
+      "grade": 61.37,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1031,
+      "grade": 76.7,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1032,
+      "grade": 64.09,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1032,
+      "grade": 71.11,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1033,
+      "grade": 74.07,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1033,
+      "grade": 64.32,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1034,
+      "grade": 84.16,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1034,
+      "grade": 77.45,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1035,
+      "grade": 69.79,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1035,
+      "grade": 70.8,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1036,
+      "grade": 72.31,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1036,
+      "grade": 78.33,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1037,
+      "grade": 66.34,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1037,
+      "grade": 58.58,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1038,
+      "grade": 80.74,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1038,
+      "grade": 91.68,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1039,
+      "grade": 73.69,
+      "assignmentid": 3
+    },
+    {
+      "studentid": 1039,
+      "grade": 80.73,
+      "assignmentid": 4
+    },
+    {
+      "studentid": 1040,
+      "grade": 62.9,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1040,
+      "grade": 78.72,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1041,
+      "grade": 52.88,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1041,
+      "grade": 70.33,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1042,
+      "grade": 50.33,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1042,
+      "grade": 56.95,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1043,
+      "grade": 81.65,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1043,
+      "grade": 90.13,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1044,
+      "grade": 75.38,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1044,
+      "grade": 67.69,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1045,
+      "grade": 71.73,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1045,
+      "grade": 64.23,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1046,
+      "grade": 85.22,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1046,
+      "grade": 96.83,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1047,
+      "grade": 66.91,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1047,
+      "grade": 88.83,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1048,
+      "grade": 72.27,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1048,
+      "grade": 72.48,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1049,
+      "grade": 76.94,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1049,
+      "grade": 87.01,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1050,
+      "grade": 76.29,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1050,
+      "grade": 69.64,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1051,
+      "grade": 75.89,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1051,
+      "grade": 56.67,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1052,
+      "grade": 91.24,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1052,
+      "grade": 80.27,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1053,
+      "grade": 82.91,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1053,
+      "grade": 91.15,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1054,
+      "grade": 100,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1054,
+      "grade": 84.91,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1055,
+      "grade": 93.88,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1055,
+      "grade": 95.93,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1056,
+      "grade": 76.43,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1056,
+      "grade": 83.92,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1057,
+      "grade": 73.59,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1057,
+      "grade": 70.01,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1058,
+      "grade": 75.48,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1058,
+      "grade": 78.19,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1059,
+      "grade": 56.03,
+      "assignmentid": 5
+    },
+    {
+      "studentid": 1059,
+      "grade": 59.15,
+      "assignmentid": 6
+    },
+    {
+      "studentid": 1060,
+      "grade": 74.27,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1060,
+      "grade": 64.6,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1061,
+      "grade": 93.34,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1061,
+      "grade": 83.44,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1062,
+      "grade": 83.69,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1062,
+      "grade": 97.87,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1063,
+      "grade": 60.51,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1063,
+      "grade": 72.1,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1064,
+      "grade": 79.77,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1064,
+      "grade": 66.09,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1065,
+      "grade": 75.35,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1065,
+      "grade": 87.28,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1066,
+      "grade": 100,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1066,
+      "grade": 100,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1067,
+      "grade": 100,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1067,
+      "grade": 92.32,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1068,
+      "grade": 80.9,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1068,
+      "grade": 70.67,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1069,
+      "grade": 56.8,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1069,
+      "grade": 66.76,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1070,
+      "grade": 65.74,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1070,
+      "grade": 50.45,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1071,
+      "grade": 83.95,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1071,
+      "grade": 93.08,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1072,
+      "grade": 57.01,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1072,
+      "grade": 80.09,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1073,
+      "grade": 100,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1073,
+      "grade": 94.32,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1074,
+      "grade": 67.06,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1074,
+      "grade": 68.19,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1075,
+      "grade": 68.31,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1075,
+      "grade": 55.18,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1076,
+      "grade": 57.19,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1076,
+      "grade": 54.38,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1077,
+      "grade": 82.14,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1077,
+      "grade": 87.2,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1078,
+      "grade": 96.99,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1078,
+      "grade": 83.2,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1079,
+      "grade": 93.63,
+      "assignmentid": 7
+    },
+    {
+      "studentid": 1079,
+      "grade": 88.37,
+      "assignmentid": 8
+    },
+    {
+      "studentid": 1080,
+      "grade": 84.02,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1080,
+      "grade": 100,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1081,
+      "grade": 97.95,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1081,
+      "grade": 87.63,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1082,
+      "grade": 79.96,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1082,
+      "grade": 65.32,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1083,
+      "grade": 84.33,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1083,
+      "grade": 86.79,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1084,
+      "grade": 48.03,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1084,
+      "grade": 61.75,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1085,
+      "grade": 100,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1085,
+      "grade": 100,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1086,
+      "grade": 87.69,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1086,
+      "grade": 66.89,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1087,
+      "grade": 71.9,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1087,
+      "grade": 83.69,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1088,
+      "grade": 88.24,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1088,
+      "grade": 89.12,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1089,
+      "grade": 51.56,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1089,
+      "grade": 58.2,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1090,
+      "grade": 80.89,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1090,
+      "grade": 77.74,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1091,
+      "grade": 80.64,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1091,
+      "grade": 74.6,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1092,
+      "grade": 60.75,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1092,
+      "grade": 58.13,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1093,
+      "grade": 83.91,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1093,
+      "grade": 78.83,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1094,
+      "grade": 77.13,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1094,
+      "grade": 80.32,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1095,
+      "grade": 60.95,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1095,
+      "grade": 82.63,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1096,
+      "grade": 79.46,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1096,
+      "grade": 86.13,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1097,
+      "grade": 74.63,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1097,
+      "grade": 59.73,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1098,
+      "grade": 95.58,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1098,
+      "grade": 96.0,
+      "assignmentid": 10
+    },
+    {
+      "studentid": 1099,
+      "grade": 97.22,
+      "assignmentid": 9
+    },
+    {
+      "studentid": 1099,
+      "grade": 100,
+      "assignmentid": 10
+    }
+  ]
+}

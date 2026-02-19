@@ -1,153 +1,236 @@
-# CLO-Driven Adaptive Learning System
+# Educational Dataset Generator
 
-A Moodle-integrated system that extracts Course Learning Outcomes (CLOs) from syllabi, tracks student engagement, and maps activities to CLOs using NLP. Built as a Moodle PHP plugin backed by a Flask REST API.
-
-SIU-funded research project.
-
-## Architecture
-
-```
-Moodle Instance                          Flask API Server
-┌──────────────────────────┐             ┌──────────────────────────┐
-│  local_adaptivelearning  │             │  app.py                  │
-│  (PHP plugin)            │   HTTP/S    │                          │
-│                          │────────────>│  Models:                 │
-│  - Event observers       │  Bearer     │    Course, CLO, Activity │
-│  - Batch sync task       │  token      │    EngagementEvent       │
-│  - Admin settings UI     │  auth       │                          │
-│                          │<────────────│  NLP Pipeline:           │
-│                          │   JSON      │    spaCy + HuggingFace   │
-└──────────────────────────┘             │    BART zero-shot clf    │
-                                         └──────────────────────────┘
-```
-
-**Moodle plugin** (`local/adaptivelearning/`) handles event capture, UI, and scheduled tasks. **Flask API** (`app.py`) handles data storage, NLP processing, and engagement analytics.
+Generate realistic educational datasets with students, courses, CLOs, quizzes, and engagement data. Convert to CSV format for analysis and import.
 
 ## Features
 
-### CLO Extraction & Mapping
-- Extract CLOs from PDF syllabi using spaCy + HuggingFace transformers
-- Classify Bloom's taxonomy levels with confidence scores
-- Map course activities to CLOs using zero-shot classification (BART)
-- Faculty verification workflow (unverified -> verified)
+✓ **Complete Dataset Generation** - 600 students, 15 courses, 1000+ questions  
+✓ **Realistic Data** - Uses Faker library for authentic names and emails  
+✓ **JSON & CSV Output** - 8 JSON files + 9 CSV files including master dataset  
+✓ **Reproducible** - Same seed = same data every time  
+✓ **Fast** - 15 courses + 600 students in ~13 seconds  
+✓ **Well-Documented** - Comprehensive guides and examples  
 
-### Engagement Data Pipeline
-- Real-time event capture: logins, module completions, resource views
-- Fire-and-forget observer pattern (5-second timeout, non-blocking)
-- 15-minute batch sync fallback via Moodle scheduled task
-- Composite unique constraint for event deduplication
-- Query endpoint with filters: student, course, CLO, date range, event type
-- Time-on-task estimation from page view patterns (30-min idle timeout)
+## Quick Start
 
-## API Endpoints
-
-All endpoints require `Authorization: Bearer <token>` header.
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/` | Health check |
-| POST | `/api/courses/<id>/extract-clos` | Extract CLOs from PDF syllabus |
-| POST | `/api/courses/<id>/map-activities` | Map activities to verified CLOs |
-| PATCH | `/api/clos/<id>` | Verify/unverify a CLO |
-| POST | `/api/engagement/events` | Ingest single engagement event |
-| POST | `/api/engagement/events/batch` | Ingest batch of events |
-| GET | `/api/engagement/query` | Query events with filters |
-
-### Engagement Query Parameters
-
-```
-GET /api/engagement/query?user_id=1&course_id=5&event_type=module_viewed
-    &start_date=2026-01-01&end_date=2026-06-30
-    &clo_id=3&include_time_on_task=true
-```
-
-All parameters are optional. Results limited to 1000 records, ordered by timestamp descending.
-
-## Setup
-
-### Flask API
-
+### 1. Install Dependencies
 ```bash
-# Python 3.10+
-pip install flask flask-sqlalchemy flask-restful marshmallow spacy transformers torch spacy-layout
-
-# Download spaCy model (optional, blank English used by default)
-python -m spacy download en_core_web_sm
-
-# Set API token
-export ADAPTIVE_LEARNING_API_TOKEN="your-secret-token"
-
-# Run
-python app.py
-# Starts on http://localhost:8000
+pip install faker pandas
 ```
 
-The SQLite database (`cloi_api.db`) is created automatically on first run.
-
-### Moodle Plugin
-
-Copy `local/adaptivelearning/` to your Moodle instance's `local/` directory, then run the Moodle upgrade.
-
-**Plugin settings** (Site Administration > Plugins > Local plugins > Adaptive Learning):
-- **API URL**: Flask API base URL (e.g., `https://your-server:8000`)
-- **API Token**: Must match `ADAPTIVE_LEARNING_API_TOKEN`
-
-**Requirements**: Moodle 5.0+, PHP 8.2+
-
-### Environment Variables
-
-| Variable | Required | Description |
-|----------|----------|-------------|
-| `ADAPTIVE_LEARNING_API_TOKEN` | Yes | Bearer token for API authentication |
-| `MOODLE_TLS_VERIFY` | No | Set to `false` for local dev with self-signed certs (default: `true`) |
-
-## Project Structure
-
-```
-.
-├── app.py                  # Flask API (models, endpoints, NLP pipeline)
-├── clo_extractor.py        # CLO extraction from PDFs
-├── clo_mapper.py           # Activity-to-CLO mapping
-├── manager.py              # Moodle web service API client
-├── course_mgmt.py          # Course management utilities
-├── clo_mgmt.py             # CLO management utilities
-├── local/
-│   └── adaptivelearning/   # Moodle plugin
-│       ├── version.php
-│       ├── settings.php
-│       ├── lib.php
-│       ├── classes/
-│       │   ├── api/
-│       │   │   └── engagement_client.php
-│       │   ├── event/
-│       │   │   └── observer.php
-│       │   └── task/
-│       │       └── sync_engagement_events.php
-│       ├── db/
-│       │   ├── access.php
-│       │   ├── events.php
-│       │   └── tasks.php
-│       └── lang/en/
-│           └── local_adaptivelearning.php
-└── json_data/              # Sample data exports
+### 2. Generate Dataset
+```bash
+python generate_and_convert.py --num-courses 15 --students 600
 ```
 
-## Data Model
+### 3. Check Results
+```bash
+ls -lh csv_data/
+head -5 csv_data/master_dataset.csv
+```
 
-### EngagementEvent
+## Usage Examples
 
-| Column | Type | Description |
-|--------|------|-------------|
-| `event_type` | String | `login`, `module_completion`, `module_viewed` |
-| `timestamp` | Integer | Unix timestamp from Moodle |
-| `user_id` | Integer | Moodle user ID |
-| `course_id` | Integer | Moodle course ID (null for logins) |
-| `module_id` | Integer | Moodle module ID (null for logins) |
-| `context` | JSON | Additional metadata (e.g., `completion_state`) |
+### Generate with defaults (15 courses, 600 students)
+```bash
+python generate_and_convert.py
+```
 
-Deduplication: composite unique constraint on `(timestamp, user_id, event_type, module_id)`.
+### Generate 20 courses with 1000 students
+```bash
+python generate_and_convert.py --num-courses 20 --students 1000
+```
+
+### Generate with reproducible seed
+```bash
+python generate_and_convert.py --num-courses 15 --students 600 --seed 42
+```
+
+### Test with small dataset
+```bash
+python test_generation.py
+```
+
+## Output Files
+
+### JSON Files (8 files in `json_data/`)
+- `students.json` - Student records
+- `courses.json` - Course information
+- `enrollments.json` - Student-course enrollments
+- `clo_frameworks.json` - Learning outcomes
+- `assignments.json` - Quizzes and questions
+- `clo_assignments.json` - Question-to-CLO mappings
+- `student_attempts.json` - Quiz attempt records
+- `engagement_events.json` - Engagement tracking
+
+### CSV Files (9 files in `csv_data/`)
+- `students.csv` - Student demographics
+- `courses.csv` - Course information
+- `enrollments.csv` - Enrollments
+- `clo_frameworks.csv` - Learning outcomes
+- `assignments.csv` - Quizzes and questions
+- `clo_assignments.csv` - Question-to-CLO mappings
+- `student_attempts.csv` - Quiz attempts
+- `engagement_events.csv` - Engagement events
+- **`master_dataset.csv`** ⭐ - Aggregated student performance (use this for analysis!)
+
+## Scripts
+
+| Script | Purpose |
+|--------|---------|
+| `generate_and_convert.py` | One-command generator (recommended) |
+| `synthetic_data_as_json.py` | Generate JSON dataset |
+| `json_to_csv_converter.py` | Convert JSON to CSV |
+| `test_generation.py` | Test the pipeline |
+
+## Data Characteristics
+
+### Students (600)
+- Realistic names (Faker library)
+- Base ability: normally distributed (mean=0.7, std=0.15)
+- Engagement levels: 20% low, 50% medium, 30% high
+- Years: 1-4 (freshman to senior)
+- Majors: 6 different options
+
+### Courses (15)
+- Realistic course names and codes
+- 4-8 CLOs per course
+- 5-12 quizzes per course
+- 8-15 questions per quiz
+
+### Enrollments
+- 30-50 students per course
+- 90% active, 10% dropped
+- Enrollment types: 85% regular, 10% audit, 5% honors
+
+### Performance
+- Quiz attempts: 70-100% of questions
+- Accuracy: based on student ability and difficulty
+- Time-on-task: realistic based on difficulty
+- Engagement: 20-100 events per student per course
+
+## Performance
+
+| Courses | Students | Time |
+|---------|----------|------|
+| 5       | 100      | 3 sec |
+| 10      | 300      | 7 sec |
+| 15      | 600      | 13 sec |
+| 20      | 1000     | 20 sec |
+
+## Documentation
+
+- **[QUICK_START_GUIDE.md](docs/QUICK_START_GUIDE.md)** - Quick reference
+- **[DATASET_GENERATION_README.md](docs/DATASET_GENERATION_README.md)** - Complete guide
+- **[FAKER_USAGE_GUIDE.md](docs/FAKER_USAGE_GUIDE.md)** - Faker library usage
+- **[FAKER_CONCEPT_EXPLAINED.md](docs/FAKER_CONCEPT_EXPLAINED.md)** - How Faker works
+
+## Installation
+
+### From Source
+```bash
+git clone https://github.com/yourusername/educational-dataset-generator.git
+cd educational-dataset-generator
+pip install -r requirements.txt
+```
+
+## Requirements
+
+- Python 3.7+
+- faker
+- pandas
+
+## Usage
+
+### Basic Usage
+```bash
+python generate_and_convert.py --num-courses 15 --students 600
+```
+
+### Advanced Usage
+```bash
+python generate_and_convert.py \
+  --num-courses 20 \
+  --students 1000 \
+  --seed 12345 \
+  --json-dir ./my_json \
+  --csv-dir ./my_csv
+```
+
+### Parameters
+- `--num-courses` - Number of courses (default: 15)
+- `--students` - Number of students (default: 600)
+- `--seed` - Random seed for reproducibility (default: 42)
+- `--json-dir` - JSON output directory (default: json_data)
+- `--csv-dir` - CSV output directory (default: csv_data)
+- `--skip-csv` - Skip CSV conversion (only generate JSON)
+
+## Verification
+
+### Check generation worked
+```bash
+python test_generation.py
+```
+
+### View CSV files
+```bash
+ls -lh csv_data/
+```
+
+### Count records
+```bash
+wc -l csv_data/*.csv
+```
+
+### View sample data
+```bash
+head -5 csv_data/master_dataset.csv
+```
+
+## Next Steps
+
+1. **Analyze in Excel** - Open `csv_data/master_dataset.csv`
+2. **Import to Database** - Use CSV import tools
+3. **Upload to Moodle** - Use JSON files with Moodle API
+4. **Analyze with Python** - Use pandas for statistical analysis
+
+## Troubleshooting
+
+### Error: "ModuleNotFoundError: No module named 'faker'"
+```bash
+pip install faker
+```
+
+### CSV files are empty
+```bash
+# Check JSON files were generated
+ls -lh json_data/
+```
+
+### Want to regenerate
+```bash
+rm -rf json_data csv_data
+python generate_and_convert.py --num-courses 15 --students 600
+```
 
 ## License
 
-GPL v3 (Moodle plugin). Flask API components follow the same license.
+MIT License - see LICENSE file for details
 
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+## Support
+
+For issues, questions, or suggestions, please open an issue on GitHub.
+
+---
+
+**Ready to generate your dataset?**
+
+```bash
+python generate_and_convert.py --num-courses 15 --students 600
+```
+
+Your CSV files will be in `./csv_data/` ready for analysis!

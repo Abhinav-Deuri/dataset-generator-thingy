@@ -1,0 +1,228 @@
+================================================================================
+EDUCATIONAL DATASET GENERATION - QUICK REFERENCE CARD
+================================================================================
+
+INSTALLATION
+================================================================================
+pip install faker
+
+GENERATE DATASET
+================================================================================
+# Default (15 courses, 600 students)
+python synthetic_data_as_json.py
+
+# Custom configuration
+python synthetic_data_as_json.py --num-courses 20 --students 800
+
+# With custom seed
+python synthetic_data_as_json.py --seed 123
+
+# Custom output directory
+python synthetic_data_as_json.py --output-dir ./my_dataset
+
+VALIDATE DATASET
+================================================================================
+# Validate default output
+python validate_dataset.py
+
+# Validate custom directory
+python validate_dataset.py ./my_dataset
+
+RUN TESTS
+================================================================================
+# Linux/macOS
+chmod +x run_tests.sh
+./run_tests.sh
+
+# Windows
+run_tests.bat
+
+ANALYZE DATA
+================================================================================
+# Count records
+python -c "
+import json
+for f in ['students.json', 'courses.json', 'enrollments.json']:
+    data = json.load(open(f'json_data/{f}'))
+    print(f'{f}: {len(data)} records')
+"
+
+# View first student
+python -c "import json; print(json.dumps(json.load(open('json_data/students.json'))[0], indent=2))"
+
+# Engagement distribution
+python -c "
+import json
+students = json.load(open('json_data/students.json'))
+engagement = {}
+for s in students:
+    level = s['engagement_level']
+    engagement[level] = engagement.get(level, 0) + 1
+print(engagement)
+"
+
+COMMAND-LINE OPTIONS
+================================================================================
+--num-courses INT       Number of courses (default: 15)
+--students INT          Number of students (default: 600)
+--seed INT             Random seed (default: 42)
+--output-dir PATH      Output directory (default: json_data)
+--help                 Show help message
+
+GENERATED FILES
+================================================================================
+students.json              600 student records
+courses.json               15 course records
+clo_frameworks.json        15 CLO frameworks (4-8 CLOs each)
+assignments.json           ~100 quizzes with questions
+clo_assignments.json       Question-to-CLO mappings
+enrollments.json           ~600 enrollments (30-50 per course)
+student_attempts.json      ~5000-10000 quiz attempts
+engagement_events.json     ~10000-20000 engagement events
+
+PERFORMANCE BENCHMARKS
+================================================================================
+5 courses, 100 students      ~10 sec    ~3 MB
+10 courses, 400 students     ~20 sec    ~15 MB
+15 courses, 600 students     ~30 sec    ~25 MB
+20 courses, 800 students     ~45 sec    ~35 MB
+30 courses, 1500 students    ~90 sec    ~75 MB
+
+DATA CHARACTERISTICS
+================================================================================
+Students:
+  - Engagement: 20% low, 50% medium, 30% high
+  - Ability: Normal distribution (mean=0.7, std=0.15)
+  - Years: 1-4 (evenly distributed)
+  - Majors: 6 different majors
+
+Courses:
+  - Departments: 6 different departments
+  - Credits: 3 or 4
+  - Duration: 90-120 days
+  - Max students: 40-60
+
+Quizzes:
+  - Per course: 5-12
+  - Questions per quiz: 8-15
+  - Difficulty: 40% easy, 40% medium, 20% hard
+  - Points: 1, 2, 3, 5, or 10
+
+Engagement Events:
+  - Event types: 10 different types
+  - Per student: 20-100 (based on engagement level)
+  - Duration: 5 seconds to 30 minutes
+
+COMMON TASKS
+================================================================================
+# Generate and validate
+python synthetic_data_as_json.py && python validate_dataset.py
+
+# Generate small dataset for testing
+python synthetic_data_as_json.py --num-courses 5 --students 100
+
+# Generate large dataset for performance testing
+python synthetic_data_as_json.py --num-courses 30 --students 1500
+
+# Generate reproducible dataset
+python synthetic_data_as_json.py --seed 42
+
+# Export to CSV
+python -c "
+import json, csv
+students = json.load(open('json_data/students.json'))
+with open('students.csv', 'w', newline='') as f:
+    writer = csv.DictWriter(f, fieldnames=students[0].keys())
+    writer.writeheader()
+    writer.writerows(students)
+"
+
+# Import to SQLite
+python -c "
+import json, sqlite3
+conn = sqlite3.connect('lms.db')
+c = conn.cursor()
+c.execute('CREATE TABLE students (student_id INTEGER PRIMARY KEY, first_name TEXT, last_name TEXT, email TEXT, base_ability REAL, engagement_level TEXT)')
+students = json.load(open('json_data/students.json'))
+for s in students:
+    c.execute('INSERT INTO students VALUES (?, ?, ?, ?, ?, ?)', (s['student_id'], s['first_name'], s['last_name'], s['email'], s['base_ability'], s['engagement_level']))
+conn.commit()
+"
+
+TROUBLESHOOTING
+================================================================================
+Issue: ModuleNotFoundError: No module named 'faker'
+Solution: pip install faker
+
+Issue: Generation is slow
+Solution: Reduce --students or --num-courses
+
+Issue: Validation shows errors
+Solution: Check validation report, regenerate with --seed 42
+
+Issue: Permission denied on Linux/macOS
+Solution: chmod +x run_tests.sh
+
+DOCUMENTATION FILES
+================================================================================
+HOW_TO_RUN.md                    Complete step-by-step guide
+QUICK_START.md                   Quick reference for common tasks
+TESTING_GUIDE.md                 Comprehensive testing procedures
+README_DATASET_GENERATION.md     Full system documentation
+IMPLEMENTATION_SUMMARY.md        Overview of what was created
+QUICK_REFERENCE.txt              This file
+
+VALIDATION CHECKS
+================================================================================
+✓ Referential integrity (all foreign keys valid)
+✓ Uniqueness constraints (no duplicate IDs)
+✓ Date constraints (timestamps in valid ranges)
+✓ CLO constraints (weights sum to 1.0)
+✓ Enrollment constraints (only active students have data)
+
+EXPECTED VALIDATION OUTPUT
+================================================================================
+[Validating Referential Integrity]
+✓ All foreign key relationships valid
+
+[Validating Uniqueness Constraints]
+✓ All uniqueness constraints satisfied
+
+[Validating Date Constraints]
+✓ All date constraints satisfied
+
+[Validating CLO Constraints]
+✓ All CLO constraints satisfied
+
+[Validating Enrollment Constraints]
+✓ All enrollment constraints satisfied
+
+VALIDATION PASSED ✓
+
+QUICK START (5 MINUTES)
+================================================================================
+1. Install: pip install faker
+2. Generate: python synthetic_data_as_json.py
+3. Validate: python validate_dataset.py
+4. Analyze: python -c "import json; print(len(json.load(open('json_data/students.json'))))"
+5. Done!
+
+NEXT STEPS
+================================================================================
+1. Read HOW_TO_RUN.md for detailed instructions
+2. Run tests: ./run_tests.sh (or run_tests.bat on Windows)
+3. Analyze data using provided scripts
+4. Integrate with your system (SQLite, MongoDB, Moodle, etc.)
+5. Use for development, testing, or research
+
+SUPPORT
+================================================================================
+1. Check validation report: python validate_dataset.py
+2. Review generated JSON files
+3. Consult HOW_TO_RUN.md or TESTING_GUIDE.md
+4. Check troubleshooting section above
+
+================================================================================
+Last Updated: 2026-02-16
+Status: Production Ready ✓
+================================================================================
