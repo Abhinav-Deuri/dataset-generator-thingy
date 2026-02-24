@@ -528,6 +528,91 @@ class EngagementQueryResource(Resource):
 
         return result, 200
 
+# Resource for Login Count Summary
+class LoginCountResource(Resource):
+    method_decorators = [require_api_token]
+
+    def get(self):
+        """Return how many times each user (or a specific user) has logged in.
+
+        Query params:
+          user_id    (int, optional) – filter to a single user
+          start_date (ISO 8601, optional) – lower bound on login timestamp
+          end_date   (ISO 8601, optional) – upper bound on login timestamp
+        """
+        from sqlalchemy import func
+
+        user_id = request.args.get('user_id', type=int)
+        start_date_str = request.args.get('start_date')
+        end_date_str = request.args.get('end_date')
+
+        base_query = EngagementEvent.query.filter(EngagementEvent.event_type == 'login')
+
+        if start_date_str:
+            try:
+                start_ts = int(datetime.fromisoformat(start_date_str).timestamp())
+                base_query = base_query.filter(EngagementEvent.timestamp >= start_ts)
+            except ValueError:
+                return {'error': 'Invalid start_date format. Use ISO 8601 (e.g., 2025-01-01)'}, 400
+
+        if end_date_str:
+            try:
+                end_ts = int(datetime.fromisoformat(end_date_str).timestamp())
+                base_query = base_query.filter(EngagementEvent.timestamp <= end_ts)
+            except ValueError:
+                return {'error': 'Invalid end_date format. Use ISO 8601 (e.g., 2026-12-31)'}, 400
+
+        if user_id:
+            # Single-user detail: return all login timestamps
+            events = base_query.filter(
+                EngagementEvent.user_id == user_id
+            ).order_by(EngagementEvent.timestamp.asc()).all()
+
+            return {
+                'user_id': user_id,
+                'login_count': len(events),
+                'first_login': events[0].timestamp if events else None,
+                'last_login': events[-1].timestamp if events else None,
+                'logins': [
+                    {'timestamp': e.timestamp, 'context': e.context}
+                    for e in events
+                ]
+            }, 200
+        else:
+            # All users: aggregate counts grouped by user_id
+            rows = (
+                db.session.query(
+                    EngagementEvent.user_id,
+                    func.count(EngagementEvent.id).label('login_count'),
+                    func.min(EngagementEvent.timestamp).label('first_login'),
+                    func.max(EngagementEvent.timestamp).label('last_login'),
+                )
+                .filter(EngagementEvent.event_type == 'login')
+            )
+
+            if start_date_str:
+                rows = rows.filter(EngagementEvent.timestamp >= start_ts)
+            if end_date_str:
+                rows = rows.filter(EngagementEvent.timestamp <= end_ts)
+
+            rows = rows.group_by(EngagementEvent.user_id).order_by(
+                func.count(EngagementEvent.id).desc()
+            ).all()
+
+            return {
+                'login_counts': [
+                    {
+                        'user_id': r.user_id,
+                        'login_count': r.login_count,
+                        'first_login': r.first_login,
+                        'last_login': r.last_login,
+                    }
+                    for r in rows
+                ],
+                'total_users': len(rows),
+            }, 200
+
+
 # Resource for Classify CLO
 class QuestionClassifyCLOResource(Resource):
     method_decorators = [require_api_token]
@@ -944,6 +1029,7 @@ api.add_resource(CLOMapperResource, '/api/courses/<int:course_id>/map-activities
 api.add_resource(EngagementEventResource, '/api/engagement/events')
 api.add_resource(EngagementEventBatchResource, '/api/engagement/events/batch')
 api.add_resource(EngagementQueryResource, '/api/engagement/query')
+api.add_resource(LoginCountResource, '/api/engagement/login-counts')
 api.add_resource(QuestionClassifyCLOResource, '/api/questions/classify-clo')
 api.add_resource(QuestionClassifyBatchResource, '/api/questions/classify-batch')
 api.add_resource(MoodleXMLExportResource, '/api/questions/export-moodle-xml')

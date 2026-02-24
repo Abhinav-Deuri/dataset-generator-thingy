@@ -1,236 +1,174 @@
-# Educational Dataset Generator
+# CLOTool-PRISM Dataset Generator
 
-Generate realistic educational datasets with students, courses, CLOs, quizzes, and engagement data. Convert to CSV format for analysis and import.
+Generate complete synthetic LMS datasets with students, courses, CLOs, assignments, and engagement events. Produces both JSON (for API integration) and CSV (for Excel analysis).
 
 ## Features
 
-✓ **Complete Dataset Generation** - 600 students, 15 courses, 1000+ questions  
-✓ **Realistic Data** - Uses Faker library for authentic names and emails  
-✓ **JSON & CSV Output** - 8 JSON files + 9 CSV files including master dataset  
-✓ **Reproducible** - Same seed = same data every time  
-✓ **Fast** - 15 courses + 600 students in ~13 seconds  
-✓ **Well-Documented** - Comprehensive guides and examples  
+✓ **Complete Dataset** - 200 students, 5 courses, 2000 engagement events (customizable)  
+✓ **Realistic Data** - Faker-generated names, emails, passwords, IP addresses  
+✓ **Dual Output** - 10 JSON files + 1 CSV file with 15 performance columns  
+✓ **API-Ready** - JSON matches CLOTool-PRISM app.py models exactly  
+✓ **Data Integrity** - Unique constraints on engagement events, proper relationships  
+✓ **Fast** - 200 students in ~5-10 seconds  
 
 ## Quick Start
 
 ### 1. Install Dependencies
 ```bash
-pip install faker pandas
+pip install pandas numpy faker
 ```
 
 ### 2. Generate Dataset
 ```bash
-python generate_and_convert.py --num-courses 15 --students 600
+python generate_complete_dataset.py
 ```
 
 ### 3. Check Results
 ```bash
-ls -lh csv_data/
-head -5 csv_data/master_dataset.csv
+ls -lh json_data/
+head -5 json_data/input_students.csv
 ```
 
 ## Usage Examples
 
-### Generate with defaults (15 courses, 600 students)
+### Generate with defaults (200 students, 5 courses, 2000 events)
 ```bash
-python generate_and_convert.py
+python generate_complete_dataset.py
 ```
 
-### Generate 20 courses with 1000 students
+### Generate 500 students with 10 courses
 ```bash
-python generate_and_convert.py --num-courses 20 --students 1000
+python generate_complete_dataset.py --num-students 500 --num-courses 10
 ```
 
-### Generate with reproducible seed
+### Generate large dataset (1000 students)
 ```bash
-python generate_and_convert.py --num-courses 15 --students 600 --seed 42
-```
-
-### Test with small dataset
-```bash
-python test_generation.py
+python generate_complete_dataset.py --num-students 1000 --num-events 5000
 ```
 
 ## Output Files
 
-### JSON Files (8 files in `json_data/`)
-- `students.json` - Student records
-- `courses.json` - Course information
-- `enrollments.json` - Student-course enrollments
-- `clo_frameworks.json` - Learning outcomes
-- `assignments.json` - Quizzes and questions
-- `clo_assignments.json` - Question-to-CLO mappings
-- `student_attempts.json` - Quiz attempt records
-- `engagement_events.json` - Engagement tracking
+### JSON Files (10 files in `json_data/`)
+- `users.json` - User accounts with Faker data
+- `courses.json` - Course definitions
+- `enrollments.json` - User-course enrollments
+- `clo_frameworks.json` - CLO framework definitions
+- `clos.json` - Individual CLOs (4 per course)
+- `assignments.json` - Assignment definitions
+- `clo_assignments.json` - CLO-assignment mappings
+- `grades.json` - Student assignment grades
+- `clo_grades.json` - Student CLO competency grades
+- `engagement_events.json` - User engagement events
 
-### CSV Files (9 files in `csv_data/`)
-- `students.csv` - Student demographics
-- `courses.csv` - Course information
-- `enrollments.csv` - Enrollments
-- `clo_frameworks.csv` - Learning outcomes
-- `assignments.csv` - Quizzes and questions
-- `clo_assignments.csv` - Question-to-CLO mappings
-- `student_attempts.csv` - Quiz attempts
-- `engagement_events.csv` - Engagement events
-- **`master_dataset.csv`** ⭐ - Aggregated student performance (use this for analysis!)
+### CSV Files (1 file in `json_data/`)
+- **`input_students.csv`** - Student performance data (15 columns for Excel)
 
-## Scripts
+## CSV Columns
 
-| Script | Purpose |
-|--------|---------|
-| `generate_and_convert.py` | One-command generator (recommended) |
-| `synthetic_data_as_json.py` | Generate JSON dataset |
-| `json_to_csv_converter.py` | Convert JSON to CSV |
-| `test_generation.py` | Test the pipeline |
+```
+Student_ID, Course_ID, Attendance_Percentage, Assignment_Score, Quiz_Score,
+Midterm_Score, Final_Exam_Score, Forum_Participation, Video_Engagement_Hours,
+Content_Access_Count, Login_Frequency_Per_Week, CLO1_Score, CLO2_Score,
+CLO3_Score, CLO4_Score
+```
 
-## Data Characteristics
+## Data Schema
 
-### Students (600)
-- Realistic names (Faker library)
-- Base ability: normally distributed (mean=0.7, std=0.15)
-- Engagement levels: 20% low, 50% medium, 30% high
-- Years: 1-4 (freshman to senior)
-- Majors: 6 different options
+### Engagement Events
+```json
+{
+  "event_type": "quiz_attempted",
+  "timestamp": "2025-08-23T07:08:33",
+  "user_id": 119,
+  "course_id": 4,
+  "module_id": 16,
+  "context": {
+    "duration_seconds": 657,
+    "completion": false,
+    "ip_address": "83.241.87.147"
+  }
+}
+```
 
-### Courses (15)
-- Realistic course names and codes
-- 4-8 CLOs per course
-- 5-12 quizzes per course
-- 8-15 questions per quiz
-
-### Enrollments
-- 30-50 students per course
-- 90% active, 10% dropped
-- Enrollment types: 85% regular, 10% audit, 5% honors
-
-### Performance
-- Quiz attempts: 70-100% of questions
-- Accuracy: based on student ability and difficulty
-- Time-on-task: realistic based on difficulty
-- Engagement: 20-100 events per student per course
-
-## Performance
-
-| Courses | Students | Time |
-|---------|----------|------|
-| 5       | 100      | 3 sec |
-| 10      | 300      | 7 sec |
-| 15      | 600      | 13 sec |
-| 20      | 1000     | 20 sec |
+### CLO Grades
+```json
+{
+  "course_id": 3,
+  "user_id": 1,
+  "competency_id": 9,
+  "grade": 53.43,
+  "note": "Student demonstrated understanding"
+}
+```
 
 ## Documentation
 
-- **[QUICK_START_GUIDE.md](docs/QUICK_START_GUIDE.md)** - Quick reference
-- **[DATASET_GENERATION_README.md](docs/DATASET_GENERATION_README.md)** - Complete guide
-- **[FAKER_USAGE_GUIDE.md](docs/FAKER_USAGE_GUIDE.md)** - Faker library usage
-- **[FAKER_CONCEPT_EXPLAINED.md](docs/FAKER_CONCEPT_EXPLAINED.md)** - How Faker works
-
-## Installation
-
-### From Source
-```bash
-git clone https://github.com/yourusername/educational-dataset-generator.git
-cd educational-dataset-generator
-pip install -r requirements.txt
-```
+- **[UNIFIED_DATASET_GENERATOR_GUIDE.md](UNIFIED_DATASET_GENERATOR_GUIDE.md)** - Complete guide
+- **[QUICK_START_UNIFIED_GENERATOR.md](QUICK_START_UNIFIED_GENERATOR.md)** - Quick reference
+- **[docs/FAKER_USAGE_GUIDE.md](docs/FAKER_USAGE_GUIDE.md)** - Faker library usage
 
 ## Requirements
 
 - Python 3.7+
-- faker
 - pandas
+- numpy
+- faker
 
-## Usage
+## Installation
 
-### Basic Usage
 ```bash
-python generate_and_convert.py --num-courses 15 --students 600
+pip install -r requirements.txt
 ```
 
-### Advanced Usage
+## Performance
+
+| Students | Courses | Events | Time |
+|----------|---------|--------|------|
+| 200      | 5       | 2000   | 5-10 sec |
+| 500      | 10      | 5000   | 15-20 sec |
+| 1000     | 20      | 10000  | 30-45 sec |
+
+## Integration with CLOTool-PRISM
+
+### Upload Engagement Events
 ```bash
-python generate_and_convert.py \
-  --num-courses 20 \
-  --students 1000 \
-  --seed 12345 \
-  --json-dir ./my_json \
-  --csv-dir ./my_csv
+# Batch upload
+curl -X POST http://localhost:5000/api/engagement/batch \
+  -H "Authorization: Bearer YOUR_TOKEN" \
+  -H "Content-Type: application/json" \
+  -d @json_data/engagement_events.json
 ```
 
-### Parameters
-- `--num-courses` - Number of courses (default: 15)
-- `--students` - Number of students (default: 600)
-- `--seed` - Random seed for reproducibility (default: 42)
-- `--json-dir` - JSON output directory (default: json_data)
-- `--csv-dir` - CSV output directory (default: csv_data)
-- `--skip-csv` - Skip CSV conversion (only generate JSON)
-
-## Verification
-
-### Check generation worked
-```bash
-python test_generation.py
-```
-
-### View CSV files
-```bash
-ls -lh csv_data/
-```
-
-### Count records
-```bash
-wc -l csv_data/*.csv
-```
-
-### View sample data
-```bash
-head -5 csv_data/master_dataset.csv
-```
-
-## Next Steps
-
-1. **Analyze in Excel** - Open `csv_data/master_dataset.csv`
-2. **Import to Database** - Use CSV import tools
-3. **Upload to Moodle** - Use JSON files with Moodle API
-4. **Analyze with Python** - Use pandas for statistical analysis
+### Analyze in Excel
+1. Open `json_data/input_students.csv` in Excel
+2. Create pivot tables for performance analysis
+3. Filter by Course_ID or Student_ID
 
 ## Troubleshooting
 
-### Error: "ModuleNotFoundError: No module named 'faker'"
+### Missing dependencies
 ```bash
-pip install faker
+pip install pandas numpy faker
 ```
 
-### CSV files are empty
+### Permission denied
 ```bash
-# Check JSON files were generated
-ls -lh json_data/
+mkdir -p json_data
 ```
 
-### Want to regenerate
-```bash
-rm -rf json_data csv_data
-python generate_and_convert.py --num-courses 15 --students 600
-```
+### Need help
+See `UNIFIED_DATASET_GENERATOR_GUIDE.md` for detailed documentation.
 
 ## License
 
 MIT License - see LICENSE file for details
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## Support
-
-For issues, questions, or suggestions, please open an issue on GitHub.
 
 ---
 
 **Ready to generate your dataset?**
 
 ```bash
-python generate_and_convert.py --num-courses 15 --students 600
+python generate_complete_dataset.py
 ```
 
-Your CSV files will be in `./csv_data/` ready for analysis!
+Your files will be in `./json_data/` ready for analysis and API upload!
